@@ -1,0 +1,775 @@
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_J_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_J_J_of_isTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_J_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_S_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_S_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_le_one_of_isTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_pr_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_self_S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_y_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.S_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.S_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.Q_rot_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.Q_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.add_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.apply_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.eps_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.exists_Q_J' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.exists_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.exists_face_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.exists_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.exists_pos_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.exists_rot_eq_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.exists_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.isState_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.step6_final' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.step6_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Step6.upper_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.abs_Q_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.add_mul_le_numericalRadius_opT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.continuous_Q_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.dual_sq_add_sq_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.eps_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.eq_of_Q_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.eq_of_apply_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.exists_apply_J_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.exists_dualFace_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.exists_good_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.exists_isNormal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.exists_isometry_eq_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.isClosed_isTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.isState_of_apply_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.isTop_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.isTop_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.isTop_comb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.isTop_pr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.isTop_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.isTop_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.norm_Q_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.norm_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.opT_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.sq_add_sq_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.conj_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.continuous_hsForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.eigen_of_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.eq_zero_of_forall_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.eq_zero_of_form_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.exists_optimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.first_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.form_add_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.form_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.form_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.hsForm_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.hsForm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.hsForm_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.hsForm_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.key_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.le_of_eigen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.lin_coeff_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.mem_goodSub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.norm_inv_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.pairEval_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.pairForm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.pairRot_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.ratio_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Key.sub_mem_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.HasMean.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.HasMean.congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.HasMean.const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.HasMean.sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.abs_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.avg_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.cexp_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.cos_mul_turnAngle_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.cos_ne_one_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.cos_turnAngle_add_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.cos_turnAngle_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.cos_turnAngle_sub_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.eq_zero_of_sq_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.exists_eigen_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.exists_freq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.form_eq_zero_of_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.form_self_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_cos_turnAngle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_sin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_sin_mul_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_sin_mul_sin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_sin_mul_sin_turnAngle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_weight_mul_cos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_weight_mul_sin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.hasMean_zero_of_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.norm_geom_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.norm_partSum_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.partSum_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.sub_partSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.tendsto_avg_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.tendsto_mean_smul_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.turn_apply_of_freq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Projection.turn_mem_isometries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.QSpace.inner_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.QSpace.isSymmetric_lin_mul_of_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.QSpace.lin_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.QSpace.lin_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.absConvStates_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.abs_apply_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.abs_apply_le_of_mem_absConvStates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.abs_apply_le_of_mem_projBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.abs_inner_le_numericalRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.abs_le_of_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.abs_le_one_of_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.add_mem_skewHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_apply_eq_zero_of_isMaxOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_zero_of_isState' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_le_infDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_mem_extremePoints_of_mem_isometries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_one_eq_zero_of_mem_skewHermitian_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.continuous_numericalRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.continuous_tensor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.convex_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.convex_formBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.convex_skewAnnihilator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.eq_of_mem_extremePoints_of_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_dual_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_dual_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_eq_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_fin_combination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_form_invariant_of_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_invariant_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_mem_isometries_apply_eq_one_or' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_mem_projBall_apply_eq_infDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_ne_zero_mem_skewHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_nhds_face' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_norm_le_sqrt_Q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_norming_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_projection_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_separating_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_state_eq_numericalRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_top_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exists_unit_eq_of_mem_isometries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exp_mem_isometries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exp_neg_smul_apply_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exp_smul_apply_of_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exp_smul_apply_of_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exp_smul_apply_of_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.exp_smul_mul_exp_neg_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.form_add_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.form_skew_of_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.form_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.half_add_le_numericalRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.id_mem_extremePoints_closedBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.id_notMem_skewHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.id_notMem_skewHermitian_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.infDist_pos_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isClosed_absConvStates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isClosed_formBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isClosed_isometries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isClosed_skewHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isCompact_convexHull_of_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isCompact_isometries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isCompact_isometryUnits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isCompact_projBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isCompact_stateTensors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isState_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.isState_real_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.le_numericalRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.lie_mem_skewHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.lipschitzWith_numericalRadius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.mem_extremePoints_of_exposed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.mem_projBall_of_norm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.mem_skewHermitian_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.mulI_mem_skewHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.mulI_mem_skewHermitian'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.mulI_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.mul_mem_isometries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.nontrivial_of_secondNumericalIndex_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero_hyps_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.norm_eq_one_of_mem_extremePoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.norm_exp_apply_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.norm_exp_sub_one_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.norm_le_norm_add_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.norm_le_norm_exp_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.norm_le_one_of_mem_isometries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.norm_le_one_of_mem_projBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.norm_mulI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.norm_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.norm_sub_norm_le_norm_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.not_isState_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.not_isState_rescaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.not_isState_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.not_normFromInnerProduct_sup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_bddBelow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_complex'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff_both_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff_both_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_real_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_bddAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_eq_infDist_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_eq_infDist_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_id_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_add_norm_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_mulI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_mulI_ne_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_real_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_smul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.one_add_sq_div_two_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.one_mem_extremePoints_closedBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.one_mem_isometries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.real_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.real_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_bddBelow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_complex'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff_both_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff_dualForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_zero_of_subsingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_punit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_punit_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian_complex_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.smul_mem_skewHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.sq_norm_eq_form_of_extremePoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.state_apply_eq_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.state_apply_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.step7_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.surjective_of_mem_isometries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.tensor_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.tensor_eq_of_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.tensor_mem_extremePoints_projBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.tensor_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteDimSpacesWithIndexZeroAndSecondIndexOne.zero_mem_skewHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

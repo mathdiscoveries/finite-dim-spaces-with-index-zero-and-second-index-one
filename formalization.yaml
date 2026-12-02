@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Finite-dimensional spaces with numerical index zero and second numerical index one are Euclidean (KLMM16 Problem 10.5, finite-dimensional case)"
+  description: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only). Companion paper and verification archive: https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one."
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.FA"]
+  msc2020: ["46B20", "47A12"]
+
+sources:
+  - title: "Finite-dimensional spaces with numerical index zero and second numerical index one are Euclidean (KLMM16 Problem 10.5, finite-dimensional case)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one"
+    type: paper
+    location: "https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "AI systems for mathematical discovery and Lean 4 formalization."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated review)"
+  notes: "Checked via FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean (zero sorry, zero native_decide, standard axioms only). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "FiniteDimSpacesWithIndexZeroAndSecondIndexOne"
+  theorems:
+    - name: "numericalRadius_le_infDist"
+      informal: "For every operator `T` on a real normed space, `v(T) ≤ dist(T, Z(X))`."
+    - name: "numericalIndex_eq_zero_iff"
+      informal: "In finite dimension, `n(X) = 0` exactly when `Z(X) ≠ {0}`."
+    - name: "secondNumericalIndex_eq_one_iff"
+      informal: "`n'(X) = 1` exactly when `v(T) = dist(T, Z(X))` for every operator `T`."
+    - name: "normFromInnerProduct_of_numericalIndex_eq_zero"
+      informal: "KLMM Problem 10.5 in finite dimensions: a nonzero finite-dimensional real normed space with `n(X) = 0` and `n'(X) = 1` has a norm that comes from an inner product."

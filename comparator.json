@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

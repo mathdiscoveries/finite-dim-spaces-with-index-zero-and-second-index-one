@@ -1,0 +1,30 @@
+{
+ "role": "lean-backtranslator",
+ "family": "google",
+ "model": "gemini-4-neon-xhigh",
+ "session_id": "6c3979ed-51d0-4a34-a40a-bc04e6c91449",
+ "started": "2026-12-01T22:26:16-0700",
+ "finished": "2026-12-01T22:32:04-0700",
+ "exit": 0,
+ "locked": true,
+ "brief_sha256": "772703290117dda44f6d87193ad966d59bf426046ae54f399c12cd79661e3378",
+ "input": "fidelity-packet.json only",
+ "packet_sha256": "2c255e07b5d44172a330c1fd96c86ddc6649b0bde5ba4424f67dd512f7308008",
+ "sandbox_profile_sha256": "27b91b50587d48e39a070aac44ac28a7c96517a3fe499f1517818470bc2e77e1",
+ "proxy_denied": {
+  "barred": 0,
+  "not_allowed": 142
+ },
+ "spec_author_family": "anthropic",
+ "specblind_family": "google",
+ "specblind_session_ids": [
+  "7a04e366-2d33-45b2-9c5d-ee1dd8536c96",
+  "7cc6b2d4-2741-4f91-bb0e-11f4dd989f21",
+  "9e2d22ba-48b7-4d4d-abd9-4132fe4991d8"
+ ],
+ "supersedes": {
+  "session_id": "22e46f42-01b1-4191-887a-0d2d1293b99b",
+  "packet_sha256": "08efbf81ec85356a127b71e298037036e35cf3b0205ee11da6648b9b35e96fc2"
+ },
+ "note": "Remark 13 addendum: fresh locked Gemini session on the regenerated packet (5 Spec theorems, adds apply_eq_one_or_of_forall_skewHermitian), separate from the SpecBlind sessions and the auditor session; same brief as the earlier back-translations. packet_sha256 filled by the runner from fp-record.json."
+}

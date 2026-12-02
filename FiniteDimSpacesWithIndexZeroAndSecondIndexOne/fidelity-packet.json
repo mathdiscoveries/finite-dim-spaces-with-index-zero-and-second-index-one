@@ -1,0 +1,117 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.IsState",
+      "type": "{X : Type u_1} → [inst : NormedAddCommGroup X] → [inst_1 : NormedSpace ℝ X] → X → StrongDual ℝ X → Prop",
+      "value": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (x : X) (f : StrongDual ℝ X) => ‖x‖ = 1 ∧ ‖f‖ = 1 ∧ f x = 1",
+      "value_typed": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (x : X) (f : StrongDual ℝ X) =>\n  ‖x‖ = 1 ∧ ‖f‖ = 1 ∧ (f : X → ℝ) x = 1"
+    },
+    {
+      "equations": [
+        {
+          "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.NormFromInnerProduct.eq_1",
+          "statement": "∀ (X : Type u_2) [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.NormFromInnerProduct X = ∃ (B : LinearMap.BilinForm ℝ X), (∀ (x y : X), ((B : X → X →ₗ[ℝ] ℝ) x : X → ℝ) y = ((B : X → X →ₗ[ℝ] ℝ) y : X → ℝ) x) ∧ ∀ (x : X), ‖x‖ ^ 2 = ((B : X → X →ₗ[ℝ] ℝ) x : X → ℝ) x"
+        }
+      ],
+      "kind": "def",
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.NormFromInnerProduct",
+      "type": "(X : Type u_2) → [inst : NormedAddCommGroup X] → [NormedSpace ℝ X] → Prop",
+      "value": "fun (X : Type u_2) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  ∃ (B : LinearMap.BilinForm ℝ X), (∀ (x y : X), (B x) y = (B y) x) ∧ ∀ (x : X), ‖x‖ ^ 2 = (B x) x",
+      "value_typed": "fun (X : Type u_2) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  ∃ (B : LinearMap.BilinForm ℝ X),\n    (∀ (x y : X), ((B : X → X →ₗ[ℝ] ℝ) x : X → ℝ) y = ((B : X → X →ₗ[ℝ] ℝ) y : X → ℝ) x) ∧\n      ∀ (x : X), ‖x‖ ^ 2 = ((B : X → X →ₗ[ℝ] ℝ) x : X → ℝ) x"
+    },
+    {
+      "kind": "def",
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex",
+      "type": "(X : Type u_2) → [inst : NormedAddCommGroup X] → [NormedSpace ℝ X] → ℝ",
+      "value": "fun (X : Type u_2) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  sInf {r : ℝ | ∃ (T : X →L[ℝ] X), ‖T‖ = 1 ∧ r = FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius T}"
+    },
+    {
+      "kind": "def",
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius",
+      "type": "{X : Type u_1} → [inst : NormedAddCommGroup X] → [inst_1 : NormedSpace ℝ X] → (X →L[ℝ] X) → ℝ",
+      "value": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (T : X →L[ℝ] X) =>\n  sSup\n    {r : ℝ | ∃ (x : X) (f : StrongDual ℝ X), FiniteDimSpacesWithIndexZeroAndSecondIndexOne.IsState x f ∧ r = |f (T x)|}",
+      "value_typed": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (T : X →L[ℝ] X) =>\n  sSup\n    {r : ℝ |\n      ∃ (x : X) (f : StrongDual ℝ X),\n        FiniteDimSpacesWithIndexZeroAndSecondIndexOne.IsState x f ∧ r = |(f : X → ℝ) ((T : X → X) x)|}"
+    },
+    {
+      "equations": [
+        {
+          "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex.eq_1",
+          "statement": "∀ (X : Type u_2) [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = sInf {r : ℝ | ∃ T ∉ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X, r = FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius T / Metric.infDist T (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X)}"
+        }
+      ],
+      "kind": "def",
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex",
+      "type": "(X : Type u_2) → [inst : NormedAddCommGroup X] → [NormedSpace ℝ X] → ℝ",
+      "value": "fun (X : Type u_2) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  sInf\n    {r : ℝ |\n      ∃ T ∉ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X,\n        r =\n          FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius T /\n            Metric.infDist T (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X)}"
+    },
+    {
+      "kind": "def",
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian",
+      "type": "(X : Type u_2) → [inst : NormedAddCommGroup X] → [inst_1 : NormedSpace ℝ X] → Set (X →L[ℝ] X)",
+      "value": "fun (X : Type u_2) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  {S : X →L[ℝ] X | FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius S = 0}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "ourotrix-fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Spec",
+  "theorems": [
+    {
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian",
+      "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1 → ∀ {x : X}, x ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∀ {f : StrongDual ℝ X}, f ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∀ {g : X →L[ℝ] X}, (∀ (y : X), ‖g y‖ = ‖y‖) → (∀ S ∈ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X, f (S (g x)) = 0) → f (g x) = 1 ∨ f (g x) = -1",
+      "statement_sha256": "05de54b9438e9805a1816b84e5d5eaa47641ff9561ff3a3c1629040ed6e57dfd",
+      "statement_typed": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1 → ∀ {x : X}, x ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∀ {f : StrongDual ℝ X}, f ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∀ {g : X →L[ℝ] X}, (∀ (y : X), ‖(g : X → X) y‖ = ‖y‖) → (∀ S ∈ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X, (f : X → ℝ) ((S : X → X) ((g : X → X) x)) = 0) → (f : X → ℝ) ((g : X → X) x) = 1 ∨ (f : X → ℝ) ((g : X → X) x) = -1"
+    },
+    {
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero",
+      "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X] [Nontrivial X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex X = 0 → FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1 → FiniteDimSpacesWithIndexZeroAndSecondIndexOne.NormFromInnerProduct X",
+      "statement_sha256": "bb9569898bd4801fd44d022e99a070cba02ed65836e5db7b37476c91bffb843a"
+    },
+    {
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff",
+      "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X] [Nontrivial X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex X = 0 ↔ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X ≠ {0}",
+      "statement_sha256": "0d81d9ac683048e4359f9ca5a44fa22af9e0b2d0cd45d778a8ac125665b87690"
+    },
+    {
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist",
+      "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] (T : X →L[ℝ] X), FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius T ≤ Metric.infDist T (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X)",
+      "statement_sha256": "52e508481730b9948ecc3411be9ddf9cf68a2d526fa656723bc0be353f0c7f5e"
+    },
+    {
+      "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff",
+      "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [Nontrivial X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1 ↔ ∀ (T : X →L[ℝ] X), FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius T = Metric.infDist T (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X)",
+      "statement_sha256": "a8fc31f9115eb3e6b2c676a4e9baef92bbb9d04eb8b71d7e2314e1c922ebfe1b"
+    }
+  ]
+}

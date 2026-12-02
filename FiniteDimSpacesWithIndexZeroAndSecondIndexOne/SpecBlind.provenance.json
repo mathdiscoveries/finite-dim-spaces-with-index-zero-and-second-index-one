@@ -1,0 +1,89 @@
+{
+ "model": "gemini-4-neon-xhigh",
+ "family": "google",
+ "role": "lean-spec-blind",
+ "effort": "xhigh (encoded in the model id)",
+ "session_id": "7a04e366-2d33-45b2-9c5d-ee1dd8536c96",
+ "started": "2026-11-30T23:49:19-0700",
+ "finished": "2026-12-01T00:01:14-0700",
+ "exit": 0,
+ "brief_sha256": "3cb9c681e4b9834d380106d655019611b9056b0df66aa5d9f4c3d9862a6f426f",
+ "theorem_md_sha256": "206b12b06c2cdc385c1588e48ab0583fe78428940b281d625105329eedf02f88",
+ "specblind_lean_sha256": "5c5e2162f8015e7837bcd99c4736229a9e854b687df141fc51514b94c829d41e",
+ "notes_md_sha256": "a35735a9750088c4be79c452a8645518593495f139d087c8e55579067a65ea9b",
+ "seat_log_sha256": "57ba6b93a684dee841e5c9e6a6725fd6d17fb3bd13f92001659a5f91a7f96dd1",
+ "last_message_sha256": "e484e46f484db7723b65e52a11eab9133de372d1a1ab7b6b90541ef6597d070d",
+ "sandbox_profile_sha256": "d4a19c9b07ac438090bbc6ca631937923477b62065c99d48e3738dae0c50c67b",
+ "follow_up_messages_to_seat": 0,
+ "coordinator_edits": 0,
+ "theorems": [
+  "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalIndex_eq_zero_iff",
+  "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.secondNumericalIndex_eq_one_iff",
+  "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.exists_innerProduct_of_index_zero_and_secondIndex_one",
+  "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalRadius_le_infDist_skewHermitianSet",
+  "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.apply_linearIsometry_eq_one_or_neg_one_of_secondIndex_one"
+ ],
+ "revisions": [
+  {
+   "date": "2026-12-01",
+   "role": "lean-spec-blind",
+   "family": "google",
+   "model": "gemini-4-neon-xhigh",
+   "session_id": "7cc6b2d4-2741-4f91-bb0e-11f4dd989f21",
+   "started": "2026-12-01T05:16:10-0700",
+   "finished": "2026-12-01T05:24:18-0700",
+   "exit": 0,
+   "locked": true,
+   "fresh_session": true,
+   "follow_up_messages_to_seat": 0,
+   "coordinator_edits": 0,
+   "inputs": [
+    "theorem.md",
+    "SpecBlind-v1.lean (the file above, unchanged)"
+   ],
+   "sentence": "Always v(T) <= dist(T, Z(X))",
+   "added_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalRadius_le_infDist_skewHermitianSet",
+   "brief_sha256": "4b1ca890ca7db35f5c684627b6d81c489ddf3308e76f0642c1de39b96de17a46",
+   "specblind_v1_sha256": "f80894e0d63987a0ae4d218d03126293aa91ae59c47d5896ad0c22ba4aa9ddaf",
+   "specblind_lean_sha256": "5c5e2162f8015e7837bcd99c4736229a9e854b687df141fc51514b94c829d41e",
+   "notes_md_sha256": "f6ee4e7315a3cebac7f8bd81eecb98fd54e5ed1ae141fc194df5ed030ef27d97",
+   "theorem_md_sha256": "206b12b06c2cdc385c1588e48ab0583fe78428940b281d625105329eedf02f88",
+   "sandbox_profile_sha256": "73fee520c7e84bcaf3bfd7b76d7dbccec957afeaf2f815a7cfe9eca43989bf41",
+   "why": "N2 hardening (lean-factory ruling 2026-12-01 11:20Z): the inequality half of the N2 sentence as its own Spec theorem."
+  },
+  {
+   "date": "2026-12-02",
+   "role": "lean-spec-blind",
+   "family": "google",
+   "model": "gemini-4-neon-xhigh",
+   "session_id": "9e2d22ba-48b7-4d4d-abd9-4132fe4991d8",
+   "started": "2026-12-01T21:45:13-0700",
+   "finished": "2026-12-01T21:54:46-0700",
+   "exit": 0,
+   "locked": true,
+   "fresh_session": true,
+   "follow_up_messages_to_seat": 0,
+   "coordinator_edits": 0,
+   "inputs": [
+    "theorem.md (sources/theorem-v2.md as first committed, d7f86ab)",
+    "SpecBlind-v1.lean (the file before this revision, unchanged)"
+   ],
+   "input_note": "The seat read theorem-v2.md as committed in d7f86ab, whose Part 2 quotes carried markdown blockquote markers; ddc116f removed only those markers so the verbatim check can match a multi-line claim. The quoted words are identical.",
+   "sentence": "if $n'(X)=1$, $x$ is extreme in $B$, $f$ is extreme in $B^{*}$ and $g\\in\\Iso(X)$ satisfies $f(Sgx)=0$ for every $S\\in Z(X)$, then $f(gx)=\\pm1$.",
+   "added_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.apply_linearIsometry_eq_one_or_neg_one_of_secondIndex_one",
+   "added_import": "Mathlib.Analysis.Convex.Extreme",
+   "brief_sha256": "dd9b90c37f92a0fee8b23a33261ed55fca8cfe33acad803fd26f9fe6ed5bb587",
+   "theorem_md_sha256": "28bb7c39ebdd015cd80513db120c3289ac7bdbd9af465294730bcead4dbe8530",
+   "specblind_v1_sha256": "5c5e2162f8015e7837bcd99c4736229a9e854b687df141fc51514b94c829d41e",
+   "specblind_lean_sha256": "9fe06067304a16f0f8c07aec483b8e8c059cd966044d6f7358c19b3afa453707",
+   "notes_md_sha256": "82511dfb49dddd1767f6781730d8188f4cf40a95fdfffa5d2f86611b14a1bd6d",
+   "seat_log_sha256": "b3d1c9c1532d61db1169093665d3d76cf56e4fef584dd7072e3d663286ad4d33",
+   "last_message_sha256": "3a27b822c7e93523e00261a31b1e30b527b92c7cfbba188cc8fa741385009d84",
+   "sandbox_profile_sha256": "3867f7346808f95981e77c49a62d6dc7386997292250f41a195d7ea646ba61a4",
+   "proxy_denied": {
+    "barred": 0,
+    "not_allowed": 248
+   }
+  }
+ ]
+}
