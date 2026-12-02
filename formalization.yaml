@@ -18,12 +18,12 @@ sources:
   - title: "Finite-dimensional spaces with numerical index zero and second numerical index one are Euclidean (KLMM16 Problem 10.5, finite-dimensional case)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one"
+    id: "https://doi.org/10.5281/zenodo.24746558"
     type: paper
-    location: "https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one"
+    location: "https://doi.org/10.5281/zenodo.24746558"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one."
 
 related_formalizations: []
 
