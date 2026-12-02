@@ -2,8 +2,8 @@
 version: "v0.4"
 
 project:
-  name: "Finite-dimensional spaces with numerical index zero and second numerical index one are Euclidean (KLMM16 Problem 10.5, finite-dimensional case)"
-  description: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only). Companion paper and verification archive: https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one."
+  name: "Finite-dimensional real Banach spaces with numerical index zero and second numerical index one are Euclidean"
+  description: "Let X be a nonzero finite-dimensional real Banach space with numerical index n(X) = 0 and second numerical index n'(X) = 1: X has a nonzero skew-Hermitian operator, and the numerical radius of every operator equals its distance to the Lie algebra Z(X) of skew-Hermitian operators. We prove that the norm of X comes from an inner product, settling Problem 10.5 of Kim, Lee, Martín and Merí (Problem 9.5 in their 2017 revision) in the finite-dimensional case; infinite-dimensional spaces are not treated. The proof selects S in Z(X) of top frequency by a variational principle, proves every T in Z(X) maps Sx into Z(X)x + R x at top-frequency vectors x, averages exp(tS) into contractions, and uses rank-two operators to expose single points of both unit balls. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page and archive: https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
