@@ -24,6 +24,29 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: "The companion paper. It states and proves in writing the compared statements of this package, and the Lean work formalizes them. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one."
+  - title: "On a second numerical index for Banach spaces"
+    authors:
+      - "S. K. Kim"
+      - "H. J. Lee"
+      - "M. Martín"
+      - "J. Merí"
+    id: "https://arxiv.org/abs/1604.06198"
+    type: paper
+    location: "Proc. Roy. Soc. Edinburgh Sect. A 150 (2020), no. 2, 1003-1051"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Definitions of v, Z(X), n(X), n'(X) . Theorem 3.3 : Hilbert spaces have n' = 1. Example 5.6 : H (+)_inf W and H (+)_1 W have n' < 1 for dim H >= 2, W nontrivial. Example 5.11 : dimension two."
+  - title: "Finite-dimensional Banach spaces with numerical index zero"
+    authors:
+      - "M. Martín"
+      - "J. Merí"
+      - "A. Rodríguez-Palacios"
+    id: "https://doi.org/10.1512/iumj.2004.53.2447"
+    type: paper
+    location: "Indiana Univ. Math. J. 53 (2004), 1279-1289"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). structure of finite-dimensional spaces with n = 0; Corollary 2.7: dim Z(X) <= n(n-1)/2 for a real space of dimension n, with equality exactly for Hilbert spaces."
 
 related_formalizations: []
 
