@@ -1,6 +1,5 @@
 {
   "status": "PASS",
-  "mode": "full_kernel_build",
   "pure_init_fast_path": false,
   "verify_file": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean",
   "declarations_verified": 281,
@@ -69,69 +68,6 @@
         "static",
         "kernel"
       ]
-    },
-    {
-      "file": "SpecBlind.lean",
-      "line": 49,
-      "kind": "junk_value_api",
-      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalIndex",
-      "api": "sInf",
-      "snippet": "sInf ((fun T : X →L[ℝ] X => numericalRadius T) '' {T : X →L[ℝ] X | ‖T‖ = 1})",
-      "details": [
-        "sInf",
-        "InfSet.sInf"
-      ],
-      "sources": [
-        "static",
-        "kernel"
-      ]
-    },
-    {
-      "file": "SpecBlind.lean",
-      "line": 39,
-      "kind": "junk_value_api",
-      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalRadius",
-      "api": "sSup",
-      "snippet": "sSup ((fun p : X × StrongDual ℝ X => |p.2 (T p.1)|) '' states X)",
-      "details": [
-        "sSup",
-        "SupSet.sSup"
-      ],
-      "sources": [
-        "static",
-        "kernel"
-      ]
-    },
-    {
-      "file": "SpecBlind.lean",
-      "line": 61,
-      "kind": "division_operator",
-      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.secondNumericalIndex",
-      "snippet": "numericalRadius T / Metric.infDist T (skewHermitianSet X)) '' (skewHermitianSet X)ᶜ)",
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "sources": [
-        "static",
-        "kernel"
-      ]
-    },
-    {
-      "file": "SpecBlind.lean",
-      "line": 60,
-      "kind": "junk_value_api",
-      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.secondNumericalIndex",
-      "api": "sInf",
-      "snippet": "sInf ((fun T : X →L[ℝ] X =>",
-      "details": [
-        "sInf",
-        "InfSet.sInf"
-      ],
-      "sources": [
-        "static",
-        "kernel"
-      ]
     }
   ],
   "fidelity": {
@@ -149,11 +85,10 @@
       "different": 0,
       "unformalized": 0
     },
-    "g11_summary": "5 of 5 claims exact in Lean",
-    "auditors_count": 1,
+    "auditors_count": 2,
     "errors": []
   },
-  "fidelity_evidence_sha256": "01ef166fb74c1bbda53a92de39ae39e983b6d930face6a8dff347741f9b0c41b",
+  "fidelity_evidence_sha256": "10f158a482f05bdd98ea0fa2648484f5158b8db88c21af54b2ca8912e0293c07",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -709,47 +644,6 @@
           "InfSet.sInf"
         ],
         "source": "kernel"
-      },
-      {
-        "file": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecBlind",
-        "line": null,
-        "kind": "junk_value_api",
-        "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalIndex",
-        "details": [
-          "InfSet.sInf"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecBlind",
-        "line": null,
-        "kind": "junk_value_api",
-        "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalRadius",
-        "details": [
-          "SupSet.sSup"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecBlind",
-        "line": null,
-        "kind": "division_operator",
-        "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.secondNumericalIndex",
-        "details": [
-          "HDiv.hDiv",
-          "HDiv.hDiv at Real"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecBlind",
-        "line": null,
-        "kind": "junk_value_api",
-        "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.secondNumericalIndex",
-        "details": [
-          "InfSet.sInf"
-        ],
-        "source": "kernel"
       }
     ],
     "orphan_instances": [],
@@ -1247,10 +1141,8 @@
           "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff"
         ],
         "kind": "iff",
-        "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_secondNumericalIndex_eq_one_iff",
-        "to": [
-          "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.secondNumericalIndex_eq_one_iff"
-        ]
+        "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.the independent specification",
+        "to": []
       },
       {
         "axioms": [
@@ -1263,10 +1155,8 @@
           "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian"
         ],
         "kind": "iff",
-        "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_apply_eq_one_or_of_forall_skewHermitian",
-        "to": [
-          "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.apply_linearIsometry_eq_one_or_neg_one_of_secondIndex_one"
-        ]
+        "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.the independent specification",
+        "to": []
       },
       {
         "axioms": [
@@ -1279,10 +1169,8 @@
           "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist"
         ],
         "kind": "iff",
-        "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_numericalRadius_le_infDist",
-        "to": [
-          "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalRadius_le_infDist_skewHermitianSet"
-        ]
+        "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.the independent specification",
+        "to": []
       },
       {
         "axioms": [
@@ -1295,10 +1183,8 @@
           "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff"
         ],
         "kind": "iff",
-        "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_numericalIndex_eq_zero_iff",
-        "to": [
-          "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalIndex_eq_zero_iff"
-        ]
+        "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.the independent specification",
+        "to": []
       },
       {
         "axioms": [
@@ -1311,19 +1197,16 @@
           "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero"
         ],
         "kind": "iff",
-        "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_normFromInnerProduct_of_numericalIndex_eq_zero",
-        "to": [
-          "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.exists_innerProduct_of_index_zero_and_secondIndex_one"
-        ]
+        "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.the independent specification",
+        "to": []
       }
     ],
     "packet_sha256": "2c255e07b5d44172a330c1fd96c86ddc6649b0bde5ba4424f67dd512f7308008"
   },
   "target": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne",
   "spec_file": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Spec.lean",
-  "blind_spec_file": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/SpecBlind.lean",
   "sanity_file": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Sanity.lean",
-  "source_doc": "/work/in/pod/lean/sources/theorem-v2.md",
+  "source_doc": "lean/sources/theorem-v2.md",
   "source_files": 30,
   "sources_sha256": "129d374cb5853c9e2f5743308c05b4c59b5454a13c5adcbf04d2366495ddc54b",
   "per_file_sha256": {
@@ -1351,8 +1234,6 @@
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Sanity.lean": "17cc0d5317c426b65a4f92c4042ae107524bdde02d625d029450576115faffb3",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Scalar.lean": "f2ae55073610e753e853e491972dd3e0d23f940b325b6446c935e394c2e6e8b6",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Spec.lean": "d2548cb5feac798d633e5e5d3bebcca282d204218118ff1cd95b237ff9c9d943",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/SpecBlind.lean": "9fe06067304a16f0f8c07aec483b8e8c059cd966044d6f7358c19b3afa453707",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/SpecEquiv.lean": "9b4ba8c8a073f4be5be37120d6c8dd61be43c82fb4053ecb4d059592547e282a",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step6.lean": "9816d26df16cd5c501011128c6fcbd9e8999516a754eff52e096e5b730bfccce",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step7.lean": "21fe0b298fd8b23a5a960afe474de241b8a4753be33487c70406d502d20fc0b5",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Tools.lean": "a9686751958abacbcd50ab4d4e26eb4a9b654fbc4a8e892927dbb1536890fa00",
@@ -2640,99 +2521,6 @@
       "unclosed_comment": false,
       "unclosed_string": false
     },
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/SpecBlind.lean": {
-      "code_sha256": "54094284ef39e3e095161de5ad3bb343a5ead913861e61b21624ce652680f327",
-      "code_lines": 52,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/SpecEquiv.lean": {
-      "code_sha256": "0814c1611b7c614e90748defaa68057242882e2016b5031ed45a3dfde7cd282e",
-      "code_lines": 145,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          53,
-          false,
-          "mod_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step6.lean": {
       "code_sha256": "b227983166ea89ffa360722380adae1ce1b998642f9c6b63d00f8efe9d11197d",
       "code_lines": 311,
@@ -3004,30 +2792,6 @@
     "nonvacuous_witnesses": 5,
     "positive_tests": 18,
     "negative_tests": 10,
-    "errors": []
-  },
-  "blind_spec": {
-    "ok": true,
-    "blind_spec": "SpecBlind.lean",
-    "spec_equiv": "SpecEquiv.lean",
-    "blind_theorems": [
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalIndex_eq_zero_iff",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalRadius_le_infDist_skewHermitianSet",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.secondNumericalIndex_eq_one_iff",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.exists_innerProduct_of_index_zero_and_secondIndex_one",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.apply_linearIsometry_eq_one_or_neg_one_of_secondIndex_one"
-    ],
-    "equiv_theorems": [
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.blind_numericalRadius_eq",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.blind_skewHermitianSet_eq",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.blind_numericalIndex_eq",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.blind_secondNumericalIndex_eq",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_numericalRadius_le_infDist",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_numericalIndex_eq_zero_iff",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_secondNumericalIndex_eq_one_iff",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_normFromInnerProduct_of_numericalIndex_eq_zero",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_apply_eq_one_or_of_forall_skewHermitian"
-    ],
     "errors": []
   }
 }

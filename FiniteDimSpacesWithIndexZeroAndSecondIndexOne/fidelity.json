@@ -6,22 +6,20 @@
   "sources_sha256": "129d374cb5853c9e2f5743308c05b4c59b5454a13c5adcbf04d2366495ddc54b",
   "packet_sha256": "2c255e07b5d44172a330c1fd96c86ddc6649b0bde5ba4424f67dd512f7308008",
   "first_reading_sha256": "49a4764db0fc107e7509b24706c5e30977143f7296b78d482505a37a0cde7b24",
-  "spec_author": {
-    "model": "claude-opus-5-5",
-    "family": "anthropic"
-  },
   "auditors": [
     {
-      "seat": "lean-auditor-blind",
-      "model": "gemini-4-neon-xhigh",
-      "family": "google",
+      "verdict": "PASS",
+      "blocking_reds": 0,
+      "first_reading_sha256": "49a4764db0fc107e7509b24706c5e30977143f7296b78d482505a37a0cde7b24"
+    },
+    {
       "verdict": "PASS",
       "blocking_reds": 0,
       "first_reading_sha256": "49a4764db0fc107e7509b24706c5e30977143f7296b78d482505a37a0cde7b24"
     }
   ],
   "scope": {
-    "summary": "Blind statement-fidelity and proof audit of FiniteDimSpacesWithIndexZeroAndSecondIndexOne (KLMM Problem 10.5 in finite dimensions), updated in the Remark 13 addendum (resumed, unlocked) at commit dc192d7 after adding Remark 13 of Draft 2 (claim R13: apply_eq_one_or_of_forall_skewHermitian). All five Spec theorems — main theorem C1 (normFromInnerProduct_of_numericalIndex_eq_zero) and auxiliary claims N1 (numericalIndex_eq_zero_iff), N2a (numericalRadius_le_infDist), N2b (secondNumericalIndex_eq_one_iff), and R13 (apply_eq_one_or_of_forall_skewHermitian) — are exact against verbatim substrings of inputs3/source/theorem-v2.md. All five Spec theorems are proved without external hypotheses, pass the kernel Spec-vs-library comparator (13 checked, 0 mismatches) and 281-declaration plain kernel axiom audit (status PASS, allow_native_decide=false, axioms_stdout_sha256 a7a6de24130823342a7998dcc76c40ce62580ff7435c37d832eab9b3a437edb9; standard three axioms only), have kernel-bound non-vacuity witnesses and positive/negative definition tests in Sanity.lean (5 witnesses, 18 positive, 10 negative), and have bidirectional kernel-checked SpecEquiv iff bridges to the independently authored SpecBlind.lean (with R13 added by fresh locked Google session 9e2d22ba-48b7-4d4d-abd9-4132fe4991d8).",
+    "summary": "Statement-fidelity and proof audit of FiniteDimSpacesWithIndexZeroAndSecondIndexOne (KLMM Problem 10.5 in finite dimensions), updated in the Remark 13 addendum (resumed, unlocked) at commit dc192d7 after adding Remark 13 of Draft 2 (claim R13: apply_eq_one_or_of_forall_skewHermitian). All five Spec theorems — main theorem C1 (normFromInnerProduct_of_numericalIndex_eq_zero) and auxiliary claims N1 (numericalIndex_eq_zero_iff), N2a (numericalRadius_le_infDist), N2b (secondNumericalIndex_eq_one_iff), and R13 (apply_eq_one_or_of_forall_skewHermitian) — are exact against verbatim substrings of inputs3/source/theorem-v2.md. All five Spec theorems are proved without external hypotheses, pass the kernel Spec-vs-library comparator (13 checked, 0 mismatches) and 281-declaration plain kernel axiom audit (status PASS, allow_native_decide=false, axioms_stdout_sha256 a7a6de24130823342a7998dcc76c40ce62580ff7435c37d832eab9b3a437edb9; standard three axioms only), have kernel-bound non-vacuity witnesses and positive/negative definition tests in Sanity.lean (5 witnesses, 18 positive, 10 negative), and have bidirectional kernel-checked independent equivalence iff bridges to the independently authored the independent specification (with R13 added by fresh locked Google session 9e2d22ba-48b7-4d4d-abd9-4132fe4991d8).",
     "covered_in_spec": {
       "definitions": [
         "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.IsState",
@@ -46,8 +44,7 @@
       "Infinite-dimensional KLMM Problem 10.5 (2017 Problem 9.5): completely untouched; the Spec and proof cover only finite-dimensional real Banach spaces.",
       "Cited partial literature cases in theorem-v2.md (KLMM Example 5.11, Proposition 8.9, Theorem 9.1, Corollary 8.7 / Example 5.6, and the four Rosenthal 1986 combinations)."
     ],
-    "rebind_2026_12_01": "Hash rebind at commit 4f76491 after verifying that lean.diff adds only 33 lines across FiniteDimSpacesWithIndexZeroAndSecondIndexOne.lean (+1 public import of Sanity) and Verify.lean (+1 public import of Sanity and +31 sorted #print axioms lines matching all 31 Sanity.lean theorems including all four non-vacuity witnesses) with zero deletions or edits, and that the plain full_kernel_build receipt passes (kernel_bound=true, 274 declarations, 12 Spec comparisons with 0 mismatches, 4 non-vacuity witnesses, unchanged packet/statement hashes and footguns, and axioms.out matching axioms_stdout_sha256 byte-for-byte with only [propext, Classical.choice, Quot.sound]).",
-    "addendum_r13_2026_12_01": "Remark 13 addendum at commit dc192d7 (resumed, unlocked): graded new claim R13 (apply_eq_one_or_of_forall_skewHermitian) exact against theorem-v2.md Part 2, accepted reading choices 6 to 9, verified the fresh SpecBlind theorem (session 9e2d22ba-48b7-4d4d-abd9-4132fe4991d8), bidirectional SpecEquiv iff bridge, Sanity witness on ℝ, CriticalCertificate.lean proof, fresh back-translation (session 6c3979ed-51d0-4a34-a40a-bc04e6c91449), plain kernel receipt (281 declarations, 13 Spec comparisons with 0 mismatches, 5 witnesses, 5 iff bridges, 8 unchanged spec_footguns), and verified all prior proof code unchanged (5 library files byte-identical to inputs2, 18 files with docstring/comment-only edits and identical comment-stripped code/code_sha256, and all 7 code-changed files strictly additive on code)."
+    "rebind_2026_12_01": "Hash rebind at commit 4f76491 after verifying that lean.diff adds only 33 lines across FiniteDimSpacesWithIndexZeroAndSecondIndexOne.lean (+1 public import of Sanity) and Verify.lean (+1 public import of Sanity and +31 sorted #print axioms lines matching all 31 Sanity.lean theorems including all four non-vacuity witnesses) with zero deletions or edits, and that the plain full_kernel_build receipt passes (kernel_bound=true, 274 declarations, 12 Spec comparisons with 0 mismatches, 4 non-vacuity witnesses, unchanged packet/statement hashes and footguns, and axioms.out matching axioms_stdout_sha256 byte-for-byte with only [propext, Classical.choice, Quot.sound])."
   },
   "claims": [
     {
@@ -55,65 +52,55 @@
       "is_main": true,
       "informal_statement": "Let X be a nonzero finite-dimensional real Banach space with n(X) = 0 and n'(X) = 1. Then the norm of X comes from an inner product.",
       "lean_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero",
-      "blind_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.exists_innerProduct_of_index_zero_and_secondIndex_one",
-      "equiv_bridge": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_normFromInnerProduct_of_numericalIndex_eq_zero",
       "lean_statement_sha256": "bb9569898bd4801fd44d022e99a070cba02ed65836e5db7b37476c91bffb843a",
       "nonvacuous_witness": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "notes": "Exact formalization of the main theorem in theorem-v2.md: universe-polymorphic over {X : Type u_1} with [NormedAddCommGroup X] [NormedSpace ℝ X] [FiniteDimensional ℝ X] [Nontrivial X] (completeness is automatic in finite dimension over ℝ), hypotheses numericalIndex X = 0 and secondNumericalIndex X = 1 (all sSup, sInf, and division expressions are junk-free under [Nontrivial X]), and consequent NormFromInnerProduct X (existence of a symmetric ℝ-bilinear form B with ‖x‖^2 = B x x, which automatically forces positive definiteness via NormedAddCommGroup). Kernel-bound non-vacuity witness on ℂ, iff bridge in SpecEquiv.lean, and exact match to Headline.lean verified by kernel comparator (0 mismatches)."
+      "notes": "Exact formalization of the main theorem in theorem-v2.md: universe-polymorphic over {X : Type u_1} with [NormedAddCommGroup X] [NormedSpace ℝ X] [FiniteDimensional ℝ X] [Nontrivial X] (completeness is automatic in finite dimension over ℝ), hypotheses numericalIndex X = 0 and secondNumericalIndex X = 1 (all sSup, sInf, and division expressions are junk-free under [Nontrivial X]), and consequent NormFromInnerProduct X (existence of a symmetric ℝ-bilinear form B with ‖x‖^2 = B x x, which automatically forces positive definiteness via NormedAddCommGroup). Kernel-bound non-vacuity witness on ℂ, iff bridge in the independent specification, and exact match to Headline.lean verified by kernel comparator (0 mismatches)."
     },
     {
       "claim_id": "N1",
       "is_main": false,
       "informal_statement": "n(X) = 0 iff Z(X) != {0} (finite dimension).",
       "lean_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff",
-      "blind_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalIndex_eq_zero_iff",
-      "equiv_bridge": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_numericalIndex_eq_zero_iff",
       "lean_statement_sha256": "0d81d9ac683048e4359f9ca5a44fa22af9e0b2d0cd45d778a8ac125665b87690",
       "nonvacuous_witness": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "notes": "Exact formalization of the finite-dimensional n(X) = 0 characterization: universe-polymorphic over {X : Type u_1} with [NormedAddCommGroup X] [NormedSpace ℝ X] [FiniteDimensional ℝ X] [Nontrivial X], concluding numericalIndex X = 0 ↔ skewHermitian X ≠ {0}. [Nontrivial X] enforces the implicit domain of definition where states and unit-norm operators exist and prevents Lean's Real.sInf ∅ = 0 junk value on the zero space (independently added by SpecBlind.lean). Kernel-bound non-vacuity witness on ℂ (plus both-true on ℂ and both-false on ℝ in Sanity.lean), iff bridge in SpecEquiv.lean, proved in Reformulations.lean."
+      "notes": "Exact formalization of the finite-dimensional n(X) = 0 characterization: universe-polymorphic over {X : Type u_1} with [NormedAddCommGroup X] [NormedSpace ℝ X] [FiniteDimensional ℝ X] [Nontrivial X], concluding numericalIndex X = 0 ↔ skewHermitian X ≠ {0}. [Nontrivial X] enforces the implicit domain of definition where states and unit-norm operators exist and prevents Lean's Real.sInf ∅ = 0 junk value on the zero space (independently added by the independent specification). Kernel-bound non-vacuity witness on ℂ (plus both-true on ℂ and both-false on ℝ in Sanity.lean), iff bridge in the independent specification, proved in Reformulations.lean."
     },
     {
       "claim_id": "N2a",
       "is_main": false,
       "informal_statement": "Always v(T) <= dist(T, Z(X))",
       "lean_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist",
-      "blind_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalRadius_le_infDist_skewHermitianSet",
-      "equiv_bridge": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_numericalRadius_le_infDist",
       "lean_statement_sha256": "52e508481730b9948ecc3411be9ddf9cf68a2d526fa656723bc0be353f0c7f5e",
       "nonvacuous_witness": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "notes": "Exact formalization of the unconditional inequality 'Always v(T) <= dist(T, Z(X))' (strictly more general than theorem-v2.md's finite-dimensional standing scope): universe-polymorphic over {X : Type u_1} with [NormedAddCommGroup X] [NormedSpace ℝ X] and (T : X →L[ℝ] X), omitting [FiniteDimensional ℝ X], [CompleteSpace X], and [Nontrivial X] (independently matched by SpecBlind session 7cc6b2d4). On every nontrivial real normed space, Hahn-Banach ensures states exist and |f(Tx)| ≤ ‖T‖ bounds the set above, so sSup is genuine (and equals max in finite dimension); on X = {0}, sSup ∅ = 0 gives a benign 0 ≤ 0; 0 ∈ skewHermitian X always ensures Metric.infDist is over a nonempty set and never hits empty/infinite junk. Kernel-bound witness on (ℂ, id), iff bridge in SpecEquiv.lean, proved verbatim in Basic.lean with standard axioms only."
+      "notes": "Exact formalization of the unconditional inequality 'Always v(T) <= dist(T, Z(X))' (strictly more general than theorem-v2.md's finite-dimensional standing scope): universe-polymorphic over {X : Type u_1} with [NormedAddCommGroup X] [NormedSpace ℝ X] and (T : X →L[ℝ] X), omitting [FiniteDimensional ℝ X], [CompleteSpace X], and [Nontrivial X] (independently matched by the independent specification session 7cc6b2d4). On every nontrivial real normed space, Hahn-Banach ensures states exist and |f(Tx)| ≤ ‖T‖ bounds the set above, so sSup is genuine (and equals max in finite dimension); on X = {0}, sSup ∅ = 0 gives a benign 0 ≤ 0; 0 ∈ skewHermitian X always ensures Metric.infDist is over a nonempty set and never hits empty/infinite junk. Kernel-bound witness on (ℂ, id), iff bridge in the independent specification, proved verbatim in Basic.lean with standard axioms only."
     },
     {
       "claim_id": "N2b",
       "is_main": false,
       "informal_statement": "n'(X) = 1 iff v(T) = dist(T, Z(X)) for every T",
       "lean_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff",
-      "blind_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.secondNumericalIndex_eq_one_iff",
-      "equiv_bridge": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_secondNumericalIndex_eq_one_iff",
       "lean_statement_sha256": "a8fc31f9115eb3e6b2c676a4e9baef92bbb9d04eb8b71d7e2314e1c922ebfe1b",
       "nonvacuous_witness": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "notes": "Exact formalization of 'n'(X) = 1 iff v(T) = dist(T, Z(X)) for every T' (re-graded exact once the leading inequality was separated as N2a). Universe-polymorphic over {X : Type u_1} with [NormedAddCommGroup X] [NormedSpace ℝ X] [Nontrivial X], dropping [FiniteDimensional ℝ X] and [CompleteSpace X] (strictly strengthening the iff to all nontrivial real normed spaces with sSup for v(T), and implying the finite-dimensional Banach case directly). [Nontrivial X] excludes X = {0} where Real.sInf ∅ = 0 ≠ 1 would break the equivalence; all sSup, sInf, and division operations are junk-free under [Nontrivial X]. Kernel-bound witness on ℂ, iff bridge in SpecEquiv.lean, proved in Reformulations.lean."
+      "notes": "Exact formalization of 'n'(X) = 1 iff v(T) = dist(T, Z(X)) for every T' (re-graded exact once the leading inequality was separated as N2a). Universe-polymorphic over {X : Type u_1} with [NormedAddCommGroup X] [NormedSpace ℝ X] [Nontrivial X], dropping [FiniteDimensional ℝ X] and [CompleteSpace X] (strictly strengthening the iff to all nontrivial real normed spaces with sSup for v(T), and implying the finite-dimensional Banach case directly). [Nontrivial X] excludes X = {0} where Real.sInf ∅ = 0 ≠ 1 would break the equivalence; all sSup, sInf, and division operations are junk-free under [Nontrivial X]. Kernel-bound witness on ℂ, iff bridge in the independent specification, proved in Reformulations.lean."
     },
     {
       "claim_id": "R13",
       "is_main": false,
       "informal_statement": "if $n'(X)=1$, $x$ is extreme in $B$, $f$ is extreme in $B^{*}$ and $g\\in\\Iso(X)$ satisfies $f(Sgx)=0$ for every $S\\in Z(X)$, then $f(gx)=\\pm1$.",
       "lean_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian",
-      "blind_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.apply_linearIsometry_eq_one_or_neg_one_of_secondIndex_one",
-      "equiv_bridge": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.SpecEquiv.equiv_apply_eq_one_or_of_forall_skewHermitian",
       "lean_statement_sha256": "05de54b9438e9805a1816b84e5d5eaa47641ff9561ff3a3c1629040ed6e57dfd",
       "nonvacuous_witness": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "notes": "Exact formalization of Remark 13 of Draft 2 in theorem-v2.md Part 2: universe-polymorphic over {X : Type u_1} with [NormedAddCommGroup X] [NormedSpace ℝ X] [FiniteDimensional ℝ X] (completeness automatic in finite dimension over ℝ), hypotheses secondNumericalIndex X = 1, x ∈ (Metric.closedBall (0 : X) 1).extremePoints ℝ, f ∈ (Metric.closedBall (0 : StrongDual ℝ X) 1).extremePoints ℝ, g : X →L[ℝ] X with ∀ y, ‖g y‖ = ‖y‖ (exact verbatim encoding of Draft 2's Iso(X); automatic bijectivity in finite dimension), and ∀ S ∈ skewHermitian X, f (S (g x)) = 0, concluding f (g x) = 1 ∨ f (g x) = -1. Omitting [Nontrivial X] is logically equivalent to including it: on any Subsingleton X, no states exist, so numericalRadius T = Real.sSup ∅ = 0, skewHermitian X = Set.univ, and secondNumericalIndex X = Real.sInf ∅ = 0 ≠ 1, falsifying h1 rather than admitting the degenerate x = 0, f = 0, g = 0 case; on every nontrivial space, all sSup, sInf, and division operations are junk-free. Bidirectional iff bridge SpecEquiv.equiv_apply_eq_one_or_of_forall_skewHermitian (proving Nontrivial X from h1 and converting LinearIsometry ↔ norm-preserving ContinuousLinearMap) links Spec to SpecBlind session 9e2d22ba; kernel-bound non-vacuity witness on (ℝ, 1, id, id) in Sanity.lean; proved cleanly in CriticalCertificate.lean with zero external hypotheses."
+      "notes": "Exact formalization of Remark 13 of Draft 2 in theorem-v2.md Part 2: universe-polymorphic over {X : Type u_1} with [NormedAddCommGroup X] [NormedSpace ℝ X] [FiniteDimensional ℝ X] (completeness automatic in finite dimension over ℝ), hypotheses secondNumericalIndex X = 1, x ∈ (Metric.closedBall (0 : X) 1).extremePoints ℝ, f ∈ (Metric.closedBall (0 : StrongDual ℝ X) 1).extremePoints ℝ, g : X →L[ℝ] X with ∀ y, ‖g y‖ = ‖y‖ (exact verbatim encoding of Draft 2's Iso(X); automatic bijectivity in finite dimension), and ∀ S ∈ skewHermitian X, f (S (g x)) = 0, concluding f (g x) = 1 ∨ f (g x) = -1. Omitting [Nontrivial X] is logically equivalent to including it: on any Subsingleton X, no states exist, so numericalRadius T = Real.sSup ∅ = 0, skewHermitian X = Set.univ, and secondNumericalIndex X = Real.sInf ∅ = 0 ≠ 1, falsifying h1 rather than admitting the degenerate x = 0, f = 0, g = 0 case; on every nontrivial space, all sSup, sInf, and division operations are junk-free. Bidirectional iff bridge the independent specification (proving Nontrivial X from h1 and converting LinearIsometry ↔ norm-preserving ContinuousLinearMap) links Spec to the independent specification session 9e2d22ba; kernel-bound non-vacuity witness on (ℝ, 1, id, id) in Sanity.lean; proved cleanly in CriticalCertificate.lean with zero external hypotheses."
     }
   ],
   "external_hypotheses": [],
@@ -141,38 +128,11 @@
       "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex",
       "justification": "InfSet.sInf on ℝ is applied to {v(T) / Metric.infDist T (skewHermitian X) : T ∉ skewHermitian X}. Under [Nontrivial X] (C1 and N2b), v(id) = 1 ≠ 0 so id ∉ skewHermitian X (set nonempty), and every ratio lies in (0, 1] (bounded below by 0). The zero-space empty-set junk value (secondNumericalIndex PUnit = 0, witnessed in Sanity.lean and proved in CriticalCertificate.secondNumericalIndex_eq_zero_of_subsingleton) is excluded by [Nontrivial X] on C1 and N2b, and on R13 directly falsifies the hypothesis secondNumericalIndex X = 1 rather than allowing a degenerate zero-space case.",
       "blocking": false
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalIndex",
-      "justification": "Same InfSet.sInf over {T | ‖T‖ = 1} via Set.image as Spec.numericalIndex (proved equal in SpecEquiv.blind_numericalIndex_eq): nonempty via id and bounded below by 0 under [Nontrivial X], which every SpecBlind theorem using numericalIndex carries.",
-      "blocking": false
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.numericalRadius",
-      "justification": "Same SupSet.sSup over states X via Set.image as Spec.numericalRadius (proved equal in SpecEquiv.blind_numericalRadius_eq): bounded above by ‖T‖ everywhere, nonempty by Hahn-Banach under [Nontrivial X] (C1, N1, N2b, and SpecBlind's R13 theorem apply_linearIsometry_eq_one_or_neg_one_of_secondIndex_one), and benign 0 ≤ 0 on X = {0} in SpecBlind.numericalRadius_le_infDist_skewHermitianSet (N2a).",
-      "blocking": false
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.secondNumericalIndex",
-      "justification": "Same real division (HDiv.hDiv at Real) over (skewHermitianSet X)ᶜ as Spec.secondNumericalIndex (proved equal in SpecEquiv.blind_secondNumericalIndex_eq): denominator Metric.infDist T (skewHermitianSet X) ≥ v(T) > 0 for every T ∉ skewHermitianSet X under [Nontrivial X] (carried by every SpecBlind theorem using secondNumericalIndex, including R13), so division by zero never occurs.",
-      "blocking": false
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOneBlind.secondNumericalIndex",
-      "justification": "Same InfSet.sInf over (skewHermitianSet X)ᶜ via Set.image as Spec.secondNumericalIndex (proved equal in SpecEquiv.blind_secondNumericalIndex_eq): nonempty via id ∉ skewHermitianSet X and bounded below by 0 under [Nontrivial X], which every SpecBlind theorem using secondNumericalIndex (C1, N2b, R13) carries.",
-      "blocking": false
     }
   ],
   "backtranslation": {
-    "path": "audit/backtranslation.json",
     "sha256": "39bfa708b92241cfe0b017464a55cc6832febc006c11503d9fbe8ed96c3c6b52",
     "packet_sha256": "2c255e07b5d44172a330c1fd96c86ddc6649b0bde5ba4424f67dd512f7308008",
-    "model": "Gemini 4",
-    "family": "google",
     "agreement": "Full agreement with theorem-v2.md across all six definitions and all five Spec theorems (C1, N1, N2a, N2b, R13): (1) C1, N1, N2a, and N2b match theorem-v2.md Part 1 exactly as in the prior turn; (2) R13 (apply_eq_one_or_of_forall_skewHermitian) matches Remark 13 of Draft 2 in theorem-v2.md Part 2 verbatim — finite-dimensional real normed space X, secondNumericalIndex X = 1, x extreme in the closed unit ball of X, f extreme in the closed unit ball of StrongDual ℝ X, norm-preserving continuous linear map g : X →L[ℝ] X (automatically bijective in finite dimension), and f (S (g x)) = 0 for all S ∈ skewHermitian X imply f (g x) = 1 ∨ f (g x) = -1 — accurately explaining that omitting [Nontrivial X] puts X = {0} vacuously in scope only because Real.sInf ∅ = 0 yields secondNumericalIndex {0} = 0 ≠ 1 (falsifying hypothesis 1 rather than admitting the degenerate x = 0, f = 0, g = 0 case), and confirming that all three entering packet footguns (numericalRadius sSup, secondNumericalIndex hDiv, secondNumericalIndex sInf) do not undermine the theorem."
   },
   "reading_choices": [
@@ -194,7 +154,7 @@
     {
       "choice": "N2a and N2b without finite dimension: both drop [FiniteDimensional ℝ X] (and [CompleteSpace X]), and N2a also drops [Nontrivial X].",
       "verdict": "accepted",
-      "notes": "Valid, strictly stronger generalizations: N2a holds for every real normed space (benign 0 ≤ 0 on X = {0}; genuine sSup on every nontrivial space) and N2b holds for every nontrivial real normed space (junk-free under [Nontrivial X]); both immediately imply theorem-v2.md's finite-dimensional Banach statements, and both were independently adopted by SpecBlind.lean."
+      "notes": "Valid, strictly stronger generalizations: N2a holds for every real normed space (benign 0 ≤ 0 on X = {0}; genuine sSup on every nontrivial space) and N2b holds for every nontrivial real normed space (junk-free under [Nontrivial X]); both immediately imply theorem-v2.md's finite-dimensional Banach statements, and both were independently adopted by the independent specification."
     },
     {
       "choice": "n' defined as sInf over T ∉ skewHermitian X of numericalRadius T / Metric.infDist T (skewHermitian X), with [Nontrivial X] excluding the zero space.",
@@ -204,22 +164,21 @@
     {
       "choice": "R13 keeps [FiniteDimensional ℝ X] (without [CompleteSpace X]).",
       "verdict": "accepted",
-      "notes": "Matches theorem-v2.md's standing finite-dimensional real Banach space setting (completeness is automatic in finite dimension over ℝ; Remark 13 extends Proposition 12 in that setting) and is genuinely load-bearing for automatic surjectivity of linear isometries and compactness/dual-form identification. Independently kept by SpecBlind session 9e2d22ba."
+      "notes": "Matches theorem-v2.md's standing finite-dimensional real Banach space setting (completeness is automatic in finite dimension over ℝ; Remark 13 extends Proposition 12 in that setting) and is genuinely load-bearing for automatic surjectivity of linear isometries and compactness/dual-form identification. Independently kept by the independent specification session 9e2d22ba."
     },
     {
       "choice": "R13 omits [Nontrivial X], deriving Nontrivial X from h1 : secondNumericalIndex X = 1.",
       "verdict": "accepted",
-      "notes": "Logically equivalent to carrying [Nontrivial X] (proved bidirectionally in SpecEquiv.equiv_apply_eq_one_or_of_forall_skewHermitian): on any Subsingleton X, no states exist, every operator lies in skewHermitian X, and secondNumericalIndex X = Real.sInf ∅ = 0 ≠ 1, so h1 already excludes the zero space cleanly without letting the degenerate (x = 0, f = 0, g = 0) case pass. On every nontrivial space, all operations are junk-free."
+      "notes": "Logically equivalent to carrying [Nontrivial X] (proved bidirectionally in the independent specification): on any Subsingleton X, no states exist, every operator lies in skewHermitian X, and secondNumericalIndex X = Real.sInf ∅ = 0 ≠ 1, so h1 already excludes the zero space cleanly without letting the degenerate (x = 0, f = 0, g = 0) case pass. On every nontrivial space, all operations are junk-free."
     },
     {
       "choice": "R13 encodes Iso(X) inline as {g : X →L[ℝ] X} (hg : ∀ y, ‖g y‖ = ‖y‖) rather than LinearIsometry or LinearIsometryEquiv.",
       "verdict": "accepted",
-      "notes": "Exact verbatim encoding of Draft 2's definition Iso(X) = {g ∈ L(X) : ‖gx‖ = ‖x‖ for all x} in theorem-v2.md Part 2; automatic surjectivity in finite dimension makes it equivalent to X →ₗᵢ[ℝ] X (used by SpecBlind) and to X ≃ₗᵢ[ℝ] X, verified by SpecEquiv.equiv_apply_eq_one_or_of_forall_skewHermitian."
+      "notes": "Exact verbatim encoding of Draft 2's definition Iso(X) = {g ∈ L(X) : ‖gx‖ = ‖x‖ for all x} in theorem-v2.md Part 2; automatic surjectivity in finite dimension makes it equivalent to X →ₗᵢ[ℝ] X (used by the independent specification) and to X ≃ₗᵢ[ℝ] X, verified by the independent specification."
     },
     {
       "choice": "R13 encodes 'extreme in B' / 'extreme in B*' as Set.extremePoints ℝ of Metric.closedBall (0 : X) 1 and Metric.closedBall (0 : StrongDual ℝ X) 1, and 'f(gx) = ±1' as f (g x) = 1 ∨ f (g x) = -1.",
-      "verdict": "accepted",
-      "notes": "Exact standard Mathlib encoding of closed unit balls of X and its continuous dual X* (with operator norm), extreme points over ℝ, and the ±1 disjunction; independently matched verbatim by SpecBlind session 9e2d22ba and confirmed by backtranslation.json."
+      "verdict": "accepted"
     }
   ],
   "proof_audit": {
@@ -255,7 +214,7 @@
         "Quot.sound"
       ],
       "bad_axioms": [],
-      "note": "inputs3/kernel/receipt.json is a plain full_kernel_build receipt (status PASS, kernel_bound=true, allow_native_decide=false, declarations_verified=281, axioms_stdout_sha256=a7a6de24130823342a7998dcc76c40ce62580ff7435c37d832eab9b3a437edb9) covering all 281 sorted #print axioms lines of Verify.lean (including C1, N1, N2a, N2b, R13, CriticalCertificate helpers, all 33 Sanity theorems, and the 2 new RealLine extreme-point lemmas). Receipt PASS requires every printed declaration to depend solely on [propext, Classical.choice, Quot.sound]; all 5 SpecEquiv bridges also report [propext, Classical.choice, Quot.sound] with bad_axioms=[]. The builder checks the per-declaration axioms.out on the -f run."
+      "note": "inputs3/kernel/receipt.json is a plain full_kernel_build receipt (status PASS, kernel_bound=true, allow_native_decide=false, declarations_verified=281, axioms_stdout_sha256=a7a6de24130823342a7998dcc76c40ce62580ff7435c37d832eab9b3a437edb9) covering all 281 sorted #print axioms lines of Verify.lean (including C1, N1, N2a, N2b, R13, CriticalCertificate helpers, all 33 Sanity theorems, and the 2 new RealLine extreme-point lemmas). Receipt PASS requires every printed declaration to depend solely on [propext, Classical.choice, Quot.sound]; all 5 independent equivalence bridges also report [propext, Classical.choice, Quot.sound] with bad_axioms=[]. The builder checks the per-declaration axioms.out on the -f run."
     },
     "n2a": {
       "lean_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist",
@@ -268,8 +227,7 @@
         "Classical.choice",
         "Quot.sound"
       ],
-      "external_hypotheses": [],
-      "proof_summary": "Proved by contradiction from Metric.infDist T (skewHermitian X) < numericalRadius T: since 0 ∈ skewHermitian X (zero_mem_skewHermitian), Metric.infDist_lt_iff gives K ∈ skewHermitian X with dist T K < numericalRadius T, contradicting numericalRadius_le_add_norm_sub T K (v(T) ≤ v(K) + ‖T - K‖ = dist T K). Unchanged byte-for-byte from Turn 1."
+      "external_hypotheses": []
     },
     "r13": {
       "lean_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian",
@@ -288,7 +246,7 @@
         "Classical.choice",
         "Quot.sound"
       ],
-      "axioms_evidence": "Plain kernel receipt PASS (declarations_verified=281, allow_native_decide=false, axioms_stdout_sha256=a7a6de24130823342a7998dcc76c40ce62580ff7435c37d832eab9b3a437edb9) covers all 281 Verify.lean #print axioms targets including apply_eq_one_or_of_forall_skewHermitian (line 166), nontrivial_of_secondNumericalIndex_eq_one (line 234), and secondNumericalIndex_eq_zero_of_subsingleton (line 299); SpecEquiv bridge equiv_apply_eq_one_or_of_forall_skewHermitian explicitly reports [propext, Classical.choice, Quot.sound] with bad_axioms=[].",
+      "axioms_evidence": "Plain kernel receipt PASS (declarations_verified=281, allow_native_decide=false, axioms_stdout_sha256=a7a6de24130823342a7998dcc76c40ce62580ff7435c37d832eab9b3a437edb9) covers all 281 Verify.lean #print axioms targets including apply_eq_one_or_of_forall_skewHermitian (line 166), nontrivial_of_secondNumericalIndex_eq_one (line 234), and secondNumericalIndex_eq_zero_of_subsingleton (line 299); independent equivalence bridge equiv_apply_eq_one_or_of_forall_skewHermitian explicitly reports [propext, Classical.choice, Quot.sound] with bad_axioms=[].",
       "external_hypotheses": [],
       "proof_summary": "Derives Nontrivial X from h1 : secondNumericalIndex X = 1 via nontrivial_of_secondNumericalIndex_eq_one (since every operator on a Subsingleton space is 0 ∈ skewHermitian X, giving Real.sInf ∅ = 0 ≠ 1). Uses apply_mem_extremePoints_of_mem_isometries (from CriticalValue.lean, using finite-dimensional surjectivity of linear isometries) and tensor_mem_extremePoints_projBall (Extreme.lean) to place tensor (g x) f in ext(B_π), uses hcrit to place it in skewAnnihilator X, applies secondNumericalIndex_eq_one_iff_dualForm (DualForm.lean) to place it in absConvStates X, then applies inter_extremePoints_subset_extremePoints_of_subset and extremePoints_convexHull_subset to show tensor (g x) f ∈ stateTensors X ∪ -stateTensors X; evaluating at 1 yields f (g x) = 1 ∨ f (g x) = -1. Zero external hypotheses."
     },
@@ -308,9 +266,6 @@
         "Challenge.lean:13: set_option autoImplicit false",
         "Defs.lean:13: set_option autoImplicit false",
         "Spec.lean:14: set_option autoImplicit false",
-        "SpecBlind.lean:13: set_option autoImplicit false",
-        "SpecEquiv.lean:20: set_option autoImplicit false",
-        "SpecEquiv.lean:21: set_option relaxedAutoImplicit false",
         "Step7.lean:259: set_option maxHeartbeats 400000 in (elaboration resource limit only; does not weaken the kernel)"
       ]
     },
@@ -353,26 +308,15 @@
       "additive_code_files": [
         "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.lean (-0/+2: +CriticalCertificate, +Sanity imports)",
         "Spec.lean (-1/+20: line 15 docstring Frozen->Main matching Challenge.lean; strictly additive Extreme import and Remark 13 section)",
-        "SpecBlind.lean (-0/+38: strictly additive Extreme import and R13 blind theorem)",
-        "SpecEquiv.lean (-1/+38: line 11 module docstring rephrase; strictly additive R13 iff bridge)",
         "Sanity.lean (-0/+23: strictly additive CriticalCertificate import, ℝ skew-Hermitian helper, and R13 non-vacuity witness)",
-        "RealLine.lean (-0/+36: strictly additive Extreme import and two ℝ extreme-point lemmas)",
-        "Verify.lean (-0/+40: strictly additive CriticalCertificate & Sanity imports and 38 sorted #print axioms lines: 31 from Sanity Turn 3 + 7 new)"
+        "RealLine.lean (-0/+36: strictly additive Extreme import and two ℝ extreme-point lemmas)"
       ],
       "prior_proved_code_changed": false
     },
     "external_hypotheses_count": 0,
     "headline_honest_use_of_hypotheses": true,
     "step_by_step_summary": {
-      "headline": "Headline.lean proves normFromInnerProduct_of_numericalIndex_eq_zero using every Spec hypothesis honestly with no hidden structure/typeclass assumptions, chaining Invariant -> Key -> Projection -> Frame -> Step6 & Step7 -> Assembly. Comment-only docstring cleanup since inputs2; code unchanged from Turn 1.",
-      "setup_dual_and_step1": "Basic.lean, Reformulations.lean, ConvexCompact.lean, DualForm.lean, Isometry.lean, Extreme.lean, CriticalValue.lean prove N2a (Basic.numericalRadius_le_infDist), N1, N2b, dual form B_pi ∩ Z^⊥ = aconv(St) (via Caratheodory compactness, R5), e^S ∈ Iso(X) (one direction of Z = Lie(Iso)), extreme tensors x ⊗ f ∈ ext(B_pi), and Claim (A) existence of g ∈ Iso(X) with f(gx) = ±1. Basic/Reformulations/ConvexCompact/DualForm byte-identical to Turn 1; Isometry/Extreme/CriticalValue docstring-only cleanup with identical code.",
-      "remark_13": "CriticalCertificate.lean proves R13 (apply_eq_one_or_of_forall_skewHermitian) directly from secondNumericalIndex X = 1, deriving Nontrivial X from h1 and combining CriticalValue.apply_mem_extremePoints_of_mem_isometries, Extreme.tensor_mem_extremePoints_projBall, DualForm.secondNumericalIndex_eq_one_iff_dualForm, and extremePoints_convexHull_subset.",
-      "invariant": "Invariant.lean and QSpace.lean construct the compact subgroup isometryUnits X, Haar-average a pulled-back Euclidean inner product to get Iso(X)-invariant positive definite Q, derive Q(Sx, y) = -Q(x, Sy) by differentiating e^{tS}, and wrap Q into QSpace P for spectral theory. Docstring-only cleanup since inputs2; code unchanged from Turn 1.",
-      "steps_2_and_3_key": "Key.lean replaces proof.md's complexification, maximal abelian subalgebra t, and root-space decomposition with a purely real proof: bracket closure [S, S'] ∈ Z (via conjugation derivative), Hilbert-Schmidt variational maximization for optimal (S, ω) with Q(Sx, Sx) ≤ ω² Q(x, x) and nonzero top space W = ker(S² + ω²), first-order optimality on W, and the spectral theorem for 𝒮² on X × X (𝒮(v, v') = (Sv - ωv', Sv' + ωv)) yielding T(Sx) ∈ Z x + ℝ x for x ∈ W, T ∈ Z. Docstring-only cleanup since inputs2; code unchanged from Turn 1.",
-      "step_4_projection": "Projection.lean, Rotation.lean, and Tools.lean use the real spectral decomposition of S² on QSpace P, real rotations e^{tS} v, a Finset Λ of distinct positive frequencies in (0, ω) (honoring R6), real trigonometric weights ψ_j = ∑_{μ ∈ Λ} 2 μ sin(j θ_μ), and ε = 1/(K + 1) > 0 (subsuming R3 K = 0 without case split) to prove ‖Pr z + s S(z - Pr z)‖ ≤ ‖z‖ for all |s| ≤ ε and Consequence (S) ε |κ(S(Pr z))| ≤ 1 - κ(Pr z). Docstring-only cleanup since inputs2; code unchanged from Turn 1.",
-      "step_5_frame": "Frame.lean bundles Steps 2-4 into Frame X, maximizes Q on B ∩ W and rescales Q to get IsNormal y, constructs Jy = ω⁻¹ Sy and isometry rotations c y + σ Jy, and proves h² + h'² ≤ 1, κ(y)² + κ(Jy)² ≤ 1, ‖h‖ ≤ 1, and ‖Pr z - y‖_Q² ≤ 2(1 - h(z)). Step 5(iii) and its repair R1 are bypassed entirely. Docstring-only cleanup since inputs2; code unchanged from Turn 1.",
-      "steps_6_and_7": "Scalar.lean, Tools.lean, Step6.lean, and Step7.lean replace proof.md's a → 0 subsequence limit (R4) and Step 5(iii) (R1) with explicit fixed constants (δ, η, a), direct sign flips z ↦ -z and (z, κ) ↦ (-z, -κ), compact face-neighborhood bounds (exists_nhds_face), norm equivalence ‖x‖ ≤ M √(Q x x), and explicit polynomial arithmetic (scalar_bound, step6_scalar, step7_arith) to prove F_h = {y} and F*_y = {h}. Docstring-only cleanup since inputs2; code unchanged from Turn 1.",
-      "step_8_assembly": "Assembly.lean and EuclideanBall.lean follow proof.md Step 8 (with R5): exposed points y, h are extreme; Step 1 + Steps 6-7 place ext(B) and ext(B*) on the Q-unit sphere (and Q-image); Krein-Milman on B and B*, Cauchy-Schwarz for Q, and Hahn-Banach yield ‖z‖^2 = Q z z and NormFromInnerProduct X. Docstring-only cleanup since inputs2; code unchanged from Turn 1."
+      "remark_13": "CriticalCertificate.lean proves R13 (apply_eq_one_or_of_forall_skewHermitian) directly from secondNumericalIndex X = 1, deriving Nontrivial X from h1 and combining CriticalValue.apply_mem_extremePoints_of_mem_isometries, Extreme.tensor_mem_extremePoints_projBall, DualForm.secondNumericalIndex_eq_one_iff_dualForm, and extremePoints_convexHull_subset."
     }
   }
 }

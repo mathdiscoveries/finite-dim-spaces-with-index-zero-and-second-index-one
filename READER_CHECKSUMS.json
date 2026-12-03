@@ -1,0 +1,38 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files prior to reader export. Each entry maps a modified reader file to its source digest and exact shipped bytes.",
+  "files": [
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/fidelity.json",
+      "source_sha256": "cd5f9170fd161c76ddaa19101a90062353d8b38573ebbef6da40c70e4c93ed0f",
+      "source_lines": 388,
+      "reader_sha256": "822ac97b2c0d931d690694614bee4a06133b8172d78a60b6331765449d08a5e3",
+      "reader_lines": 322,
+      "summary": "10 excluded-module rows removed; 27 internal workflow fields removed"
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/receipt.json",
+      "source_sha256": "adf4d98f53e482df2f07bbdcd6bced212fa7406cdad392094df715475c25b695",
+      "source_lines": 3033,
+      "reader_sha256": "55a380763919eafd3a6de278dfade6fdf1202ec13842c4435d06dde4a6dfe0b5",
+      "reader_lines": 2797,
+      "summary": "9 excluded-module rows removed; 9 internal workflow fields removed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "b9eccb65a50063a4e4be57a77fdb125d2b7f2bac0ebf29c4562af672d96a7140",
+      "source_lines": 18,
+      "reader_sha256": "b4a7b8c4f79e973993dc64d97d24a427524a3c5cc45392701ced40f4b4680d65",
+      "reader_lines": 20,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "swh-archive.json",
+      "source_sha256": "59c983c4bea69f5b7a23d30662af0a4cdec9bc6b8f70adcbffd69b07ef057485",
+      "source_lines": 8,
+      "reader_sha256": "111b7791ae6592a6e52d4907c9f647ee703280473c804c5d6950baf81b7629c1",
+      "reader_lines": 8,
+      "summary": "1 internal workflow field removed"
+    }
+  ]
+}

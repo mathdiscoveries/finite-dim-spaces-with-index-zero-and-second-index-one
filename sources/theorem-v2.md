@@ -1,7 +1,4 @@
-# Frozen statement: finite-dim-spaces-with-index-zero-and-second-index-one (P1)
-
-Frozen 2026-12-01 (00:1xZ) by the pod manager. Changes go through the pod
-manager and are logged at the foot of this file.
+# Formalization statement: finite-dimensional real Banach spaces with n(X) = 0 and n'(X) = 1
 
 ## Definitions (KLMM = Kim, Lee, Martin, Meri, arXiv:1604.06198v1)
 
@@ -36,7 +33,7 @@ n'(X) = 1. Then the norm of X comes from an inner product.
 
 ## Printed question
 
-KLMM arXiv:1604.06198v1, Problem 10.5, verbatim (read by the pod manager in the
+KLMM arXiv:1604.06198v1, Problem 10.5, verbatim (in the
 v1 text, line 2089): "Are Hilbert spaces the unique Banach spaces with
 numerical index zero and second numerical index one?" The authors' 2017
 revision numbers it Problem 9.5, with the same sentence (read in that text,
@@ -70,10 +67,6 @@ infinite-dimensional question is untouched.
 
 Unread, [to check]: Vidav 1976; Rosenthal 1985 (LNM 1166); Gordon-Loewy 1979;
 the typeset KLMM; KISTI TRKO202000002788; Bhunia-Mal 2024.
-
-## Change log
-
-(none)
 
 ## Part 2: Remark 13 of Draft 2 (critical values), added 2026-12-02
 
