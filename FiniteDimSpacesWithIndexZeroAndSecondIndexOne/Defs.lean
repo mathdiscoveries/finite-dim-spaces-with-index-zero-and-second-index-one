@@ -12,7 +12,7 @@ public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 set_option autoImplicit false
 
-/-! The definitions of `Spec.lean`, verbatim, for the proved library. `Spec.lean` itself
+/-! The definitions of `Challenge.lean`, verbatim, for the proved library. `Challenge.lean` itself
 is not imported by the proofs. -/
 
 @[expose] public noncomputable section

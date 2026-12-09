@@ -31,6 +31,11 @@
       "identifier": "https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one",
       "relation": "isSupplementTo",
       "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1512/iumj.2004.53.2447",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
   "notes": "Unrefereed AI-assisted Lean 4 formalization. No human mathematician has yet refereed the proof."

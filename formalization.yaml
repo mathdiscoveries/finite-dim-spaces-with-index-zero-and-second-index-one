@@ -51,7 +51,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only)."
+  scope: "Lean 4 + Mathlib formalization comparing 5 theorems in Solution.lean against Challenge.lean (including Remark 13, apply_eq_one_or_of_forall_skewHermitian; Solution.lean and the audited library of 281 declarations in Verify.lean contain zero sorry, zero native_decide, and standard axioms only, while Challenge.lean holds the 5 intentional Palomar Comparator sorry placeholders)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -61,14 +61,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "AI systems for mathematical discovery and Lean 4 formalization."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (a completed local lake build of FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean) and an internal kernel comparison of the statement module against the proving library; independent Palomar Comparator verification is prospective and runs only after submission; individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
-      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+      prompting_notes: "The human author (Tyler B. Hughes) selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical verification was performed locally by the Lean 4 kernel, with an internal kernel comparison of the statement module against the proving library; independent Palomar Comparator verification takes place only after submission."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author (Tyler B. Hughes) defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel performed mechanical proof checking in a completed local build (lake build and FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean axiom checks), together with an internal kernel comparison of the statement module against the proving library. Independent Palomar Comparator verification has not yet run; it takes place in the Palomar submission pipeline after submission. Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None."
@@ -76,8 +76,8 @@ fidelity:
 review:
   status: agent-reviewed
   reviewers:
-    - "AI systems (automated review)"
-  notes: "Checked via FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean (zero sorry, zero native_decide, standard axioms only). No human mathematician has yet refereed the proof."
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Mechanically checked locally via full-kernel Lean 4.35 build of FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean (281 verified declarations; 5 compared theorems in comparator.json; 33 Sanity theorems including 5 non-vacuity witnesses, 18 positive tests, and 10 negative tests; Solution.lean and the audited library contain zero sorry, zero native_decide, standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 5 intentional Palomar Comparator sorry placeholders). Independent Palomar Comparator replay of Solution.lean against Challenge.lean and automated editorial review take place in the Palomar submission pipeline after submission. Beyond mechanical Lean and axiom checking, an automated statement-fidelity assessment examined the 5 formal theorem statements, definitions, 5 non-vacuity witnesses, domain and quantifier guards, and 8 footgun sign-offs by mapping and comparing them against their informal mathematical statements across 5 of 5 claims; the pinned FiniteDimSpacesWithIndexZeroAndSecondIndexOne/fidelity.json records the claim-mapping ledger, witness references, and sign-offs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "FiniteDimSpacesWithIndexZeroAndSecondIndexOne"
@@ -90,3 +90,5 @@ alignment:
       informal: "`n'(X) = 1` exactly when `v(T) = dist(T, Z(X))` for every operator `T`."
     - name: "normFromInnerProduct_of_numericalIndex_eq_zero"
       informal: "KLMM Problem 10.5 in finite dimensions: a nonzero finite-dimensional real normed space with `n(X) = 0` and `n'(X) = 1` has a norm that comes from an inner product."
+    - name: "apply_eq_one_or_of_forall_skewHermitian"
+      informal: "Remark 13: in finite dimension, if `n'(X) = 1`, `x` is extreme in the closed unit ball `B`, `f` is extreme in `B*`, and the linear isometry `g` satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`, then `f (g x) = ±1`."

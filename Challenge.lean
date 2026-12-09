@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Normed.Operator.Basic
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
+public import Mathlib.Analysis.Convex.Extreme
 
 set_option autoImplicit false
 
@@ -74,6 +75,17 @@ theorem secondNumericalIndex_eq_one_iff [Nontrivial X] :
 theorem normFromInnerProduct_of_numericalIndex_eq_zero [FiniteDimensional ℝ X] [Nontrivial X]
     (h0 : numericalIndex X = 0) (h1 : secondNumericalIndex X = 1) :
     NormFromInnerProduct X := by
+  sorry
+
+/-- Remark 13 (critical values at extreme points): if `n'(X) = 1`, `x` is extreme in `B`, `f` is
+extreme in `B*`, and the linear isometry `g` satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`,
+then `f (g x) = ±1`. -/
+theorem apply_eq_one_or_of_forall_skewHermitian [FiniteDimensional ℝ X]
+    (h1 : secondNumericalIndex X = 1) {x : X}
+    (hx : x ∈ (Metric.closedBall (0 : X) 1).extremePoints ℝ) {f : StrongDual ℝ X}
+    (hf : f ∈ (Metric.closedBall (0 : StrongDual ℝ X) 1).extremePoints ℝ) {g : X →L[ℝ] X}
+    (hg : ∀ y, ‖g y‖ = ‖y‖) (hcrit : ∀ S ∈ skewHermitian X, f (S (g x)) = 0) :
+    f (g x) = 1 ∨ f (g x) = -1 := by
   sorry
 
 end FiniteDimSpacesWithIndexZeroAndSecondIndexOne

@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "finite_dim_spaces_with_index_zero_and_second_index_one",
+  "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }
