@@ -36,6 +36,46 @@
       "identifier": "https://doi.org/10.1512/iumj.2004.53.2447",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1604.06198",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/prm.2018.75",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.2140/pjm.1986.124.417",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1093/qmath/has050",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4064/dm805-9-2019",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/03081087.2023.2176413",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00025-021-01430-5",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-031-02104-6_16",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
   "notes": "Unrefereed AI-assisted Lean 4 formalization. No human mathematician has yet refereed the proof."

@@ -32,7 +32,7 @@ sources:
       - "J. Merí"
     id: "https://arxiv.org/abs/1604.06198"
     type: paper
-    location: "Proc. Roy. Soc. Edinburgh Sect. A 150 (2020), no. 2, 1003-1051"
+    location: "Proc. Roy. Soc. Edinburgh Sect. A 150 (2020), no. 2, 1003-1051 (doi:10.1017/prm.2018.75)"
     relationship: background
     author_endorsement: not-contacted
     note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Definitions of v, Z(X), n(X), n'(X) . Theorem 3.3 : Hilbert spaces have n' = 1. Example 5.6 : H (+)_inf W and H (+)_1 W have n' < 1 for dim H >= 2, W nontrivial. Example 5.11 : dimension two."
@@ -47,6 +47,108 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). structure of finite-dimensional spaces with n = 0; Corollary 2.7: dim Z(X) <= n(n-1)/2 for a real space of dimension n, with equality exactly for Hilbert spaces."
+  - title: "Functional Hilbertian sums"
+    authors:
+      - "H. P. Rosenthal"
+    id: "https://doi.org/10.2140/pjm.1986.124.417"
+    type: paper
+    location: "Pacific J. Math. 124 (1986), no. 2, 417-467"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Sections 1-2 and Introduction read in cached open-access full text. Background analysis of the Lie algebra of skew-Hermitian operators of a real Banach space, proving Theorem 3 (p. 421): a real n-dimensional Banach space (n >= 2) with dim Z(X) > (n - 1)(n - 2)/2 is Euclidean."
+  - title: "Numerical radius of rank-one operators on Banach spaces"
+    authors:
+      - "M. Chica"
+      - "M. Martín"
+      - "J. Merí"
+    id: "https://doi.org/10.1093/qmath/has050"
+    type: paper
+    location: "Quart. J. Math. 65 (2014)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related prior work logged in the literature search (author copy read in part: Lemma 4.2 on the rank-one numerical index; operator norm without quotient by Z(X))."
+  - title: "On the numerical index with respect to an operator"
+    authors:
+      - "V. Kadets"
+      - "M. Martín"
+      - "J. Merí"
+      - "A. Pérez"
+      - "A. Quero"
+    id: "https://arxiv.org/abs/1905.12257"
+    type: paper
+    location: "Dissertationes Math. 547 (2020); https://doi.org/10.4064/dm805-9-2019"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related prior work logged in the literature search (abstract and Theorems 4.5 and 4.7 read; numerical index with respect to a norm-one operator without quotient by Z(X))."
+  - title: "On various types of density of numerical radius attaining operators"
+    authors:
+      - "S. Dantas"
+      - "S. K. Kim"
+      - "H. J. Lee"
+      - "M. Mazzitelli"
+    id: "https://arxiv.org/abs/2010.00280"
+    type: paper
+    location: "Linear and Multilinear Algebra (2023); https://doi.org/10.1080/03081087.2023.2176413"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related prior work logged in the literature search (section around Definition 1 read; Bishop-Phelps-Bollobas point property for micro-transitive norms with n'(X) > 0, no converse characterization of Hilbert spaces)."
+  - title: "On Mazur rotations problem and its multidimensional versions"
+    authors:
+      - "F. Cabello Sánchez"
+      - "V. Ferenczi"
+      - "B. Randrianantoanina"
+    id: "https://arxiv.org/abs/2012.08344"
+    type: paper
+    location: "arXiv:2012.08344 (2020)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related prior work logged in the literature search (section on Rosenthal read; survey on norm symmetries and isometries of Hilbertian sums under transitivity hypotheses, no numerical radius)."
+  - title: "On the compact operators case of the Bishop-Phelps-Bollobás property for numerical radius"
+    authors:
+      - "D. García"
+      - "M. Maestre"
+      - "M. Martín"
+      - "Ó. Roldán"
+    id: "https://doi.org/10.1007/s00025-021-01430-5"
+    type: paper
+    location: "Results Math. (2021); https://arxiv.org/abs/2102.10937"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related prior work logged in the literature search (arXiv:2102.10937 grepped in full; defines compact-operator variant n'_K and proves n'_K(H) = 1 for real Hilbert spaces, no converse)."
+  - title: "The Bishop-Phelps-Bollobás Theorem: An Overview"
+    authors:
+      - "S. Dantas"
+      - "D. García"
+      - "M. Maestre"
+      - "Ó. Roldán"
+    id: "https://doi.org/10.1007/978-3-031-02104-6_16"
+    type: paper
+    location: "Springer (2022)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related prior work logged in the literature search (open repository copy grepped in full and Section 2.7 read; quotes the definition of n'(X) only, no converse)."
+  - title: "A numerical range approach to Birkhoff-James orthogonality with applications"
+    authors:
+      - "M. Martín"
+      - "J. Merí"
+      - "A. Quero"
+      - "S. Roy"
+      - "D. Sain"
+    id: "https://arxiv.org/abs/2306.02638"
+    type: paper
+    location: "arXiv:2306.02638 (2023)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related prior work logged in the literature search (grepped in full; characterizes Hilbert spaces via Birkhoff-James orthogonality without Z(X))."
+  - title: "On the simultaneous zero inclusion property and characterization of Inner product space"
+    authors:
+      - "S. Ghosh"
+    id: "https://arxiv.org/abs/2610.13378"
+    type: paper
+    location: "arXiv:2610.13378 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related prior work logged in the literature search (grepped; characterizes smooth almost-LUR inner product spaces via simultaneous zero inclusion, without Z(X) or quotient distance)."
 
 related_formalizations: []
 
@@ -61,14 +163,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (a completed local lake build of FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean) and an internal kernel comparison of the statement module against the proving library; independent Palomar Comparator verification is prospective and runs only after submission; individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "The human author (Tyler B. Hughes) selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical verification was performed locally by the Lean 4 kernel, with an internal kernel comparison of the statement module against the proving library; independent Palomar Comparator verification takes place only after submission."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author (Tyler B. Hughes) defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel performed mechanical proof checking in a completed local build (lake build and FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean axiom checks), together with an internal kernel comparison of the statement module against the proving library. Independent Palomar Comparator verification has not yet run; it takes place in the Palomar submission pipeline after submission. Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None."
@@ -77,7 +179,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Mechanically checked locally via full-kernel Lean 4.35 build of FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean (281 verified declarations; 5 compared theorems in comparator.json; 33 Sanity theorems including 5 non-vacuity witnesses, 18 positive tests, and 10 negative tests; Solution.lean and the audited library contain zero sorry, zero native_decide, standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 5 intentional Palomar Comparator sorry placeholders). Independent Palomar Comparator replay of Solution.lean against Challenge.lean and automated editorial review take place in the Palomar submission pipeline after submission. Beyond mechanical Lean and axiom checking, an automated statement-fidelity assessment examined the 5 formal theorem statements, definitions, 5 non-vacuity witnesses, domain and quantifier guards, and 8 footgun sign-offs by mapping and comparing them against their informal mathematical statements across 5 of 5 claims; the pinned FiniteDimSpacesWithIndexZeroAndSecondIndexOne/fidelity.json records the claim-mapping ledger, witness references, and sign-offs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
+  notes: "Mechanically checked locally via full-kernel Lean 4.35 build of FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean (281 verified declarations; 5 compared theorems in comparator.json; 33 Sanity theorems including 5 hypothesis-satisfiability witnesses, 18 positive tests, and 10 negative tests; Solution.lean and the audited library contain zero sorry, zero native_decide, standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 5 intentional Palomar Comparator sorry placeholders). Independent Palomar Comparator replay of Solution.lean against Challenge.lean and automated editorial review take place in the Palomar submission pipeline after submission. Beyond mechanical Lean and axiom checking, an automated statement-fidelity assessment examined the 5 formal theorem statements, definitions, 5 hypothesis-satisfiability witnesses, domain and quantifier guards, and 8 footgun sign-offs by mapping and comparing them against their informal mathematical statements across 5 of 5 claims; the pinned FiniteDimSpacesWithIndexZeroAndSecondIndexOne/fidelity.json records the claim-mapping ledger, witness references, and sign-offs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "FiniteDimSpacesWithIndexZeroAndSecondIndexOne"
