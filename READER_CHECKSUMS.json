@@ -11,6 +11,1164 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Assembly.lean",
+      "source_sha256": "1fe89f9920c89591e84c4fe02d4a66024e5443fe733e6af8b55f14ca739099ae",
+      "source_lines": 106,
+      "reader_sha256": "1fe89f9920c89591e84c4fe02d4a66024e5443fe733e6af8b55f14ca739099ae",
+      "reader_lines": 106,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "5dd7430c8ec5d149d7b3544e27644d9e109c847fe3a39b6a4ed28b5868b30160",
+      "dossier_code_sha256": "c08c2d97b45326a10748aaa17227e7140f13d9f4089958094574553cb11c59f1",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/CriticalValue.lean",
+      "source_sha256": "018935731684dcfe1937df6e1693b67f2be41a1ed20d4a76dd9a99b6500d1e4f",
+      "source_lines": 116,
+      "reader_sha256": "018935731684dcfe1937df6e1693b67f2be41a1ed20d4a76dd9a99b6500d1e4f",
+      "reader_lines": 116,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "663a07fc29c190d19ffec89911b6e6e757bc05f8e83ca3cdbb34ee12d1d0e00b",
+      "dossier_code_sha256": "e497bd287d6e9f52224ddbdf28b94ed1ed5b32bb7ae7693fe65ea7eb8f272ce1",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Defs.lean",
+      "source_sha256": "b6d5b20d56e42af85a9f11acef7524d2f8a19e115d58e7a149b0ef11a8a1882a",
+      "source_lines": 50,
+      "reader_sha256": "b6d5b20d56e42af85a9f11acef7524d2f8a19e115d58e7a149b0ef11a8a1882a",
+      "reader_lines": 50,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "57183e7f20566d9ecd06cedcb7c308008fd8b9ba47eb0236a768aa3ea322d33d",
+      "dossier_code_sha256": "64880cc0e68bcd7bb15bcf8b7ae034b5890815b12887a0857a2a92d14167210d",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/EuclideanBall.lean",
+      "source_sha256": "9b9daaa2ef58d3e9cc9e384f3d02fa0da19d7d2d0104be4088ac0062798622f6",
+      "source_lines": 135,
+      "reader_sha256": "9b9daaa2ef58d3e9cc9e384f3d02fa0da19d7d2d0104be4088ac0062798622f6",
+      "reader_lines": 135,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "bdae73fa7136b68c52023d10cac683a05541087fb7cad9b1806f8f4bdc7765a9",
+      "dossier_code_sha256": "a5b5c6ab603e10a7b0713f8a8508256eac903964358852f3c4d379fe11df89f1",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Extreme.lean",
+      "source_sha256": "049c31f6a89485f8a3525b4ae4b83533e9a6f63c03be7dc6ba638e299edf146d",
+      "source_lines": 255,
+      "reader_sha256": "049c31f6a89485f8a3525b4ae4b83533e9a6f63c03be7dc6ba638e299edf146d",
+      "reader_lines": 255,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "23d9aff2483789fc5fc3dd3e4c7a2f3525160d424521c1c3a726f77385f1a6d6",
+      "dossier_code_sha256": "b69b28f6e2d11adba7f339f9898ca3e732403285a827ac1b32fa910255c2f680",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Frame.lean",
+      "source_sha256": "c91398c07b4b95fae85f706244c88e8206bee15e34659af31ec3d04f8071057f",
+      "source_lines": 353,
+      "reader_sha256": "c91398c07b4b95fae85f706244c88e8206bee15e34659af31ec3d04f8071057f",
+      "reader_lines": 353,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "848986e85c1ec3a08a6a7f9aa117f612287bb0b3bcf7557981c8cfe519e42cbb",
+      "dossier_code_sha256": "09452b16da053a4caeb263ceaedd92d2ffee529127029a625d87ceb4d0efcd4f",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Headline.lean",
+      "source_sha256": "82ce18012562112ac3561842b8249f469e5e68c8beb6778b490c5cd37fefa468",
+      "source_lines": 53,
+      "reader_sha256": "82ce18012562112ac3561842b8249f469e5e68c8beb6778b490c5cd37fefa468",
+      "reader_lines": 53,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "19b74da03eeb38b18ea28de2f3fd687db51d71aa29f48a0e688b5350045aba01",
+      "dossier_code_sha256": "2e327eac92660a2bb39021d5c967f209f0bd6614a6d2cde3d286ac3231060db7",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Invariant.lean",
+      "source_sha256": "dbda4d01c7dcfe5deea281dcf380fa7327cb85c588afd0e5de018e2f12daea39",
+      "source_lines": 176,
+      "reader_sha256": "dbda4d01c7dcfe5deea281dcf380fa7327cb85c588afd0e5de018e2f12daea39",
+      "reader_lines": 176,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "725b9ead9cfc299888c74bc1287b5b6366e261896095ed488b8249238723b401",
+      "dossier_code_sha256": "60fbea053a4144e6dfd0d681315761a60b845c346344bb6f98beb82e99027fbc",
+      "dossier_doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Isometry.lean",
+      "source_sha256": "9c2218e9b0c56b90aa13dae40b6eafd5df5d53389cdee1bfd34b6da5119d886a",
+      "source_lines": 191,
+      "reader_sha256": "9c2218e9b0c56b90aa13dae40b6eafd5df5d53389cdee1bfd34b6da5119d886a",
+      "reader_lines": 191,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f6430fd3653af39811c59889bb2251da6429038c96fb7c4924aaf86e0d22a6b9",
+      "dossier_code_sha256": "f90aeb03fb6cc30b63cb2c53ebd10d94a00b42ed02c2643bb41f39c03ec75a94",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Key.lean",
+      "source_sha256": "a45d59555f35e4c9e538c9953da467263b3541126be33117ceb037539b78b3e6",
+      "source_lines": 656,
+      "reader_sha256": "a45d59555f35e4c9e538c9953da467263b3541126be33117ceb037539b78b3e6",
+      "reader_lines": 656,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "23f9edda7c48e50c88c28802a06ea246ee9e2a0d466a683758fd4d4418a5ffeb",
+      "dossier_code_sha256": "0e5b42923609ae1258a2352fe9aa11fe8fa99a72260e2484f9d680d4af0759b6",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          240,
+          false,
+          "mod_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "mod_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "mod_doc"
+        ],
+        [
+          311,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ],
+        [
+          351,
+          false,
+          "decl_doc"
+        ],
+        [
+          359,
+          false,
+          "decl_doc"
+        ],
+        [
+          528,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Projection.lean",
+      "source_sha256": "204620114a43b20985e837b43392d8bfe7c96cbcad2cab83e1aa59a10be181ed",
+      "source_lines": 546,
+      "reader_sha256": "204620114a43b20985e837b43392d8bfe7c96cbcad2cab83e1aa59a10be181ed",
+      "reader_lines": 546,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "8a245d7893f42b81c291516744a6b16a9e3abff3fbe061b6cafb07c9fd6ca245",
+      "dossier_code_sha256": "4001a5da3cf266150c4b587a4dc1f259799461df2aff5f7bdb4aa579c6e0ffb9",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "mod_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "mod_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          200,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "mod_doc"
+        ],
+        [
+          270,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "mod_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ],
+        [
+          343,
+          false,
+          "decl_doc"
+        ],
+        [
+          384,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/QSpace.lean",
+      "source_sha256": "46301183b7b0502c50d9af9bdbc31ac0d98417ed4359d61ef078938aac0a6750",
+      "source_lines": 101,
+      "reader_sha256": "46301183b7b0502c50d9af9bdbc31ac0d98417ed4359d61ef078938aac0a6750",
+      "reader_lines": 101,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "86e2212d584e8e8c302425770292f06b9bd410d54ba1dcd215e49a2e1ce6138a",
+      "dossier_code_sha256": "981bf89a0e3d0ef3b21f4d56b15ee00719640e44cab58bfb2ae45480db33f916",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Rotation.lean",
+      "source_sha256": "e748c498b6c16b12b1d7e802a7289d992097b76833bf2da92ae7139e9e8bc522",
+      "source_lines": 91,
+      "reader_sha256": "e748c498b6c16b12b1d7e802a7289d992097b76833bf2da92ae7139e9e8bc522",
+      "reader_lines": 91,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9e4417609813be98543c2bb472fd6b3027378e43c863d5619b25a4fc2ee5861d",
+      "dossier_code_sha256": "33deabdb3b2e3897447b0ec39c04427b88c2d519e61828b0702adcfcda1b0d93",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Sanity.lean",
+      "source_sha256": "f6165b023ca3776ed18082b063b6d739df2b32eb2d1d5fce93cecb9ce84260d6",
+      "source_lines": 252,
+      "reader_sha256": "f6165b023ca3776ed18082b063b6d739df2b32eb2d1d5fce93cecb9ce84260d6",
+      "reader_lines": 252,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "17cc0d5317c426b65a4f92c4042ae107524bdde02d625d029450576115faffb3",
+      "dossier_code_sha256": "61b182f1d250a90c033b43d1bea4b49aeeaede96d77a6f3dcf72386f71d5588f",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "mod_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "mod_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "mod_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "mod_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "mod_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Scalar.lean",
+      "source_sha256": "f2ae55073610e753e853e491972dd3e0d23f940b325b6446c935e394c2e6e8b6",
+      "source_lines": 147,
+      "reader_sha256": "f2ae55073610e753e853e491972dd3e0d23f940b325b6446c935e394c2e6e8b6",
+      "reader_lines": 147,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "54f4c33c21e028dca17e097c9d115234803b72f657dc31cca25913559b515000",
+      "dossier_code_sha256": "d0bd52b23e5e1e0c01360fe445299e7763da1122ffa9d378e2828a928b4ff1aa",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step6.lean",
+      "source_sha256": "9816d26df16cd5c501011128c6fcbd9e8999516a754eff52e096e5b730bfccce",
+      "source_lines": 373,
+      "reader_sha256": "9816d26df16cd5c501011128c6fcbd9e8999516a754eff52e096e5b730bfccce",
+      "reader_lines": 373,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2c0b08c40496a3f54890da43395d2214eefcb87c04697c849113eac6311a42b1",
+      "dossier_code_sha256": "b227983166ea89ffa360722380adae1ce1b998642f9c6b63d00f8efe9d11197d",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step7.lean",
+      "source_sha256": "21fe0b298fd8b23a5a960afe474de241b8a4753be33487c70406d502d20fc0b5",
+      "source_lines": 395,
+      "reader_sha256": "21fe0b298fd8b23a5a960afe474de241b8a4753be33487c70406d502d20fc0b5",
+      "reader_lines": 395,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "dfe6f6bc769c9082226cac479166485a0472676d266d937e5dc4bc2009c4a7bb",
+      "dossier_code_sha256": "fc8173ffaa7fa10be03167dd56b3de6c234425ea2663b7f7b09ce257442e4e63",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Tools.lean",
+      "source_sha256": "a9686751958abacbcd50ab4d4e26eb4a9b654fbc4a8e892927dbb1536890fa00",
+      "source_lines": 150,
+      "reader_sha256": "a9686751958abacbcd50ab4d4e26eb4a9b654fbc4a8e892927dbb1536890fa00",
+      "reader_lines": 150,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "e4155d83bfc45a6062117ae06ae7927bb4a586424cfde2471eb1271e5fbaf25f",
+      "dossier_code_sha256": "5c4eadf67080f744bc90e902d79db97f69c789efe51c36ddeed7fef79a6b890a",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean",
+      "source_sha256": "b8cf40487d1582562c2558ae079b2bf0591aac56a14cf42ad453d5d4b2975ae8",
+      "source_lines": 318,
+      "reader_sha256": "b8cf40487d1582562c2558ae079b2bf0591aac56a14cf42ad453d5d4b2975ae8",
+      "reader_lines": 318,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b04ce7889475ae61bffd729ffc83a8e101b027b87941fad750a588be3112cba7",
+      "dossier_code_sha256": "43167af0c438b581e6527b6e794e47ed34fb160a877210c87e475850e19265db",
+      "dossier_doc_slots": [
+        [
+          26,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/fidelity-packet.json",
       "source_sha256": "c11114ea0ca3fb4da6ebed993eb7b3c94cfc2dcd454851569956c4e8d389dad2",
       "source_lines": 117,
@@ -22,15 +1180,15 @@
       "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/fidelity.json",
       "source_sha256": "98b57b37de8079f2e608c44686393243da349b0c93e06b1d2166904acba16025",
       "source_lines": 195,
-      "reader_sha256": "8bc46fc3a53b03993d539b4a79f05a341d3a07265944356309ca6d0b632fea87",
+      "reader_sha256": "1a96be68e0fca41f74e4f5a6d7d4f52d53e38f9f7a31a67e68451fa860345131",
       "reader_lines": 92,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/receipt.json",
-      "source_sha256": "a5c587321d214a51ad775f749ee1d49d1a57d39802adaf5a4ce9c54bc4473f47",
-      "source_lines": 3040,
-      "reader_sha256": "71b699a5dc1141989e298532bc949bf5803256bf757d1c78a0958dd04c75482f",
+      "source_sha256": "cfc37c7f53651f5ce04274ee3aa0961f02cae9000a102817c9109baf78b7c89b",
+      "source_lines": 3128,
+      "reader_sha256": "d62cb7a4a0f56a922b8591f2e91a28101661976d375713690b898065c589c673",
       "reader_lines": 2539,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },

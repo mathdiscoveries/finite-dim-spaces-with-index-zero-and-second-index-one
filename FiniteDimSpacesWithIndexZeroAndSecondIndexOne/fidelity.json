@@ -3,7 +3,7 @@
   "target": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne",
   "pinned_commit": "dc192d7",
   "spec_commit": "dc192d7",
-  "sources_sha256": "133386b14892351eb98fb57ee6305326e3f084c0cf5a3e3081ce560127a84c72",
+  "sources_sha256": "96395db39af22c8ca3ecac33cb83c4b9662f24195d6e68088eaa07028b2eedc0",
   "scope": {
     "summary": "The five Challenge propositions and six definitions were read against the informal theorem statement and the kernel packet. A completed local Lean 4 kernel build is recorded in kernel/receipt.json: status PASS, kernel_bound true, declarations_verified 281, axioms_stdout_sha256 a7a6de24130823342a7998dcc76c40ce62580ff7435c37d832eab9b3a437edb9. kernel_fidelity records five statement hashes and five matched Sanity witnesses. kernel_audit records 13 declarations checked in the internal comparison of the statement module against the proving library, with no mismatches. kernel/axioms.out supplies the per-declaration axiom lists. This audit compared the shipped files and recomputed hashes without running Lean."
   },

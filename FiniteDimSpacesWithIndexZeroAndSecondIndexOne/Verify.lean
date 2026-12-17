@@ -31,7 +31,9 @@ public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Step7
 public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Headline
 public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Sanity
 
-/-! Axiom footprint of every public theorem of the proved library. -/
+/-! Axiom footprint of each explicitly listed public theorem of the proved library.
+Compiler-generated auxiliary theorems (such as `*.eq_1`, `*.eq_def`, `*.congr_simp`)
+are not separately queried. -/
 
 #print axioms FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_J_J
 #print axioms FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_J_J_of_isTop

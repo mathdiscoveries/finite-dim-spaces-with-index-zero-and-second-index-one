@@ -186,7 +186,7 @@ theorem normFromInnerProduct_of_numericalIndex_eq_zero_hyps_complex :
   ⟨ℂ, inferInstance, inferInstance, inferInstance, inferInstance, numericalIndex_complex,
     secondNumericalIndex_complex⟩
 
-/-! ### Non-vacuity witnesses, in the kernel gate's form `∃ hypotheses, True` -/
+/-! ### Hypothesis-satisfiability witnesses, in the kernel gate's form `∃ hypotheses, True` -/
 
 /-- `ℂ` and its identity meet every hypothesis of `numericalRadius_le_infDist`. -/
 theorem numericalRadius_le_infDist_nonvacuous :
