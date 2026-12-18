@@ -1,30 +1,19 @@
 {
   "schema_version": 2,
   "target": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne",
-  "sources_sha256": "96395db39af22c8ca3ecac33cb83c4b9662f24195d6e68088eaa07028b2eedc0",
+  "sources_sha256": "d2c5112d99d966b424498e9797c2d9ecf1ad1829305949b31c19256fdd67e49a",
   "scope": {
     "axiom_reports": 281,
     "specification_definitions": 6,
     "compared_theorems": 5,
     "supporting": 276,
-    "note": "The 281 axiom reports count only the explicitly listed standalone #print axioms queries in FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean. This is not a census of all public library declarations. No separate counts are added for Sanity.lean, definitions or compiler-generated auxiliaries such as *.eq_1. Verify.lean explicitly queries 33 Sanity.lean theorems within the 276 supporting queries. Excluding those names would leave 248 reports."
+    "note": "axiom_reports counts the 281 explicitly listed standalone #print axioms queries in FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean, not all public library declarations. The 276 supporting queries include all 33 named theorems from Sanity.lean. Excluding Sanity.lean leaves 248 queries, including the five compared theorems. Definitions and compiler-generated auxiliaries such as *.eq_1 are outside the query list."
   },
   "external_hypotheses": [],
   "discipline": "pure-math",
   "claims": [
     {
-      "claim_id": "first-index-zero",
-      "informal_statement": "On a nonzero finite-dimensional real normed space (`[Nontrivial X]`, `[FiniteDimensional ℝ X]`), `n(X) = 0` exactly when `Z(X) ≠ {0}`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": false,
-      "lean_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff",
-      "lean_statement_sha256": "0d81d9ac683048e4359f9ca5a44fa22af9e0b2d0cd45d778a8ac125665b87690",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff_nonvacuous"
-    },
-    {
-      "claim_id": "radius-distance-bound",
+      "claim_id": "radius_distance",
       "informal_statement": "Always v(T) <= dist(T, Z(X))",
       "fidelity": "exact",
       "counts_as_lean": true,
@@ -35,7 +24,18 @@
       "nonvacuous_witness": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist_nonvacuous"
     },
     {
-      "claim_id": "second-index-one",
+      "claim_id": "index_zero",
+      "informal_statement": "For a nonzero finite-dimensional real normed space X, n(X) = 0 iff Z(X) != {0}.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff",
+      "lean_statement_sha256": "0d81d9ac683048e4359f9ca5a44fa22af9e0b2d0cd45d778a8ac125665b87690",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff_nonvacuous"
+    },
+    {
+      "claim_id": "second_index_one",
       "informal_statement": "On a nonzero real normed space (`[Nontrivial X]`), `n'(X) = 1` exactly when `v(T) = dist(T, Z(X))` for every operator `T`.",
       "fidelity": "exact",
       "counts_as_lean": true,
@@ -61,7 +61,7 @@
       "informal_statement": "Remark 13: in finite dimension, if `n'(X) = 1`, `x` is extreme in the closed unit ball `B`, `f` is extreme in `B*`, and the linear isometry `g` satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`, then `f (g x) = ±1`.",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
+      "is_main": false,
       "lean_theorem": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian",
       "lean_statement_sha256": "05de54b9438e9805a1816b84e5d5eaa47641ff9561ff3a3c1629040ed6e57dfd",
       "witness_coverage": "required",
@@ -72,22 +72,22 @@
     {
       "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex",
       "kind": "junk_value_api",
-      "justification": "the frozen specification (source-only) 46 takes real sInf over ‖T‖ = 1. Both compared uses assume Nontrivial X. The identity then has norm one, and numericalRadius_id gives a member 1. Every member is ≥ 0 by numericalRadius_nonneg, as encoded in numericalIndex_bddBelow. On a subsingleton the unit sphere would be empty and its real infimum 0, which is why the nontriviality binder matters."
+      "justification": "The real sInf ranges over radii of operators of norm exactly one. With Nontrivial X, ContinuousLinearMap.norm_id puts the identity on that sphere. numericalIndex_bddBelow supplies zero as a lower bound via numericalRadius_nonneg. The finite-dimensional minimum used in numericalIndex_eq_zero_iff comes from continuity on the compact sphere. On a subsingleton the empty sphere gives sInf ∅ = 0, but both comparisons using this index require Nontrivial X."
     },
     {
       "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius",
       "kind": "junk_value_api",
-      "justification": "the frozen specification (source-only) 37 takes real sSup of |f (T x)|. Under Nontrivial X, exists_state supplies a pair. IsState gives ‖f‖ = ‖x‖ = 1, so state_apply_le bounds each absolute value by ‖T‖. In finite dimension exists_state_eq_numericalRadius attains the supremum. On a subsingleton there is no unit vector, real sSup ∅ = 0 and the sole operator is zero. The unrestricted distance inequality then reads 0 ≤ 0."
+      "justification": "The real sSup uses |f (T x)| with IsState x f. exists_state gives a pair for Nontrivial X. state_apply_le bounds every value by ‖T‖ and numericalRadius_bddAbove records boundedness. exists_state_eq_numericalRadius gives attainment in nonzero finite dimension. On a subsingleton there is no unit vector, so sSup ∅ = 0. The only operator is zero and the distance bound becomes 0 ≤ 0."
     },
     {
       "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex",
       "kind": "division_operator",
-      "justification": "the frozen specification (source-only) 51 divides in ℝ. Each admitted T satisfies T ∉ skewHermitian X. Its nonnegative radius is nonzero, hence positive, and numericalRadius_le_infDist bounds it above by Metric.infDist T (skewHermitian X). Equivalently infDist_pos_of_notMem gives strict positivity directly. zero_mem_skewHermitian excludes distance to ∅. The real zero divisor convention contributes no ratio."
+      "justification": "The existential requires T ∉ skewHermitian X. zero_mem_skewHermitian and isClosed_skewHermitian make infDist_pos_of_notMem applicable without dimension assumptions. Thus Metric.infDist T (skewHermitian X) is strictly positive for every admitted T. Real division by zero returns zero but contributes no ratio, even when the complement is empty."
     },
     {
       "declaration": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex",
       "kind": "junk_value_api",
-      "justification": "the frozen specification (source-only) 50 takes real sInf over operators outside the zero set. For Nontrivial X, id_notMem_skewHermitian supplies the identity. The ratios are positive and at most one by numericalRadius_nonneg, exclusion of zero radius and numericalRadius_le_infDist, giving the lower bound in secondNumericalIndex_bddBelow. For Subsingleton X the set is empty and secondNumericalIndex_eq_zero_of_subsingleton gives 0. This falsifies the premise n′ = 1 in Remark 13."
+      "justification": "secondNumericalIndex_bddBelow bounds the real ratio set below by zero. On Nontrivial X, id_notMem_skewHermitian gives a member, with positive denominator by infDist_pos_of_notMem. For Subsingleton X all operators are zero, the set is empty and sInf ∅ = 0 by secondNumericalIndex_eq_zero_of_subsingleton. This rules out the premise of R13. The other comparisons using this index explicitly require Nontrivial X."
     }
   ],
   "omitted_internal_footgun_signoffs": 4,

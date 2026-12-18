@@ -9,9 +9,10 @@ public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Basic
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Topology.MetricSpace.ProperSpace
 
-/-! The two equivalences of the source document's Definitions section, in finite dimension:
-`n(X) = 0` iff `Z(X) ≠ {0}`, by compactness of the unit sphere of `L(X)`; and `n'(X) = 1` iff
-`v(T) = dist(T, Z(X))` for every `T`, since always `v(T) ≤ dist(T, Z(X))`. -/
+/-! The two equivalences of the source document's Definitions section for a nonzero real normed
+space `X`: in finite dimension, `n(X) = 0` iff `Z(X) ≠ {0}`, by compactness of the unit sphere of
+`L(X)`; and in any nonzero real normed space, `n'(X) = 1` iff `v(T) = dist(T, Z(X))` for every
+`T`, since always `v(T) ≤ dist(T, Z(X))`. -/
 
 public section
 
@@ -40,7 +41,7 @@ theorem exists_ne_zero_mem_skewHermitian (hZ : skewHermitian X ≠ {0}) :
 
 variable [FiniteDimensional ℝ X] [Nontrivial X]
 
-/-- In finite dimension, `n(X) = 0` exactly when `Z(X) ≠ {0}`. -/
+/-- On a nonzero finite-dimensional real normed space, `n(X) = 0` exactly when `Z(X) ≠ {0}`. -/
 theorem numericalIndex_eq_zero_iff :
     numericalIndex X = 0 ↔ skewHermitian X ≠ {0} := by
   constructor
@@ -85,7 +86,8 @@ theorem secondNumericalIndex_bddBelow :
     exact div_nonneg (numericalRadius_nonneg T) Metric.infDist_nonneg⟩
 
 omit [FiniteDimensional ℝ X] in
-/-- `n'(X) = 1` exactly when `v(T) = dist(T, Z(X))` for every operator `T`. -/
+/-- On a nonzero real normed space, `n'(X) = 1` exactly when `v(T) = dist(T, Z(X))` for every
+operator `T`. -/
 theorem secondNumericalIndex_eq_one_iff :
     secondNumericalIndex X = 1 ↔
       ∀ T : X →L[ℝ] X, numericalRadius T = Metric.infDist T (skewHermitian X) := by

@@ -11,6 +11,78 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "ee382156ace98152b71feda709017b142e87f19e05c9cdc6be7b58932fcce75f",
+      "source_lines": 92,
+      "reader_sha256": "ee382156ace98152b71feda709017b142e87f19e05c9cdc6be7b58932fcce75f",
+      "reader_lines": 92,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "8f372f7180d751d8846c3ae3f9c246df48b4d2c6b3702ae889ad135681617ed8",
+      "dossier_code_sha256": "f56369622d4ffa383e39cf27bc1f72d17b5e81e901ed6b65766a524f6022b2ac",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Assembly.lean",
       "source_sha256": "1fe89f9920c89591e84c4fe02d4a66024e5443fe733e6af8b55f14ca739099ae",
       "source_lines": 106,
@@ -720,6 +792,38 @@
       ]
     },
     {
+      "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Reformulations.lean",
+      "source_sha256": "48d1ff434e61785c95dd63aab473c71fd081c12b92d6f2fb80f003a88e7c6851",
+      "source_lines": 119,
+      "reader_sha256": "48d1ff434e61785c95dd63aab473c71fd081c12b92d6f2fb80f003a88e7c6851",
+      "reader_lines": 119,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2ae2108d1c4f2140df97d2d9cf33616bf742e6fb49939052d50b9d4cf5f87048",
+      "dossier_code_sha256": "4834e9bc85fec1e2da89c0fdc27be913f5a038463ac18c7127c36bc5d5f988c3",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Rotation.lean",
       "source_sha256": "e748c498b6c16b12b1d7e802a7289d992097b76833bf2da92ae7139e9e8bc522",
       "source_lines": 91,
@@ -1178,17 +1282,17 @@
     },
     {
       "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/fidelity.json",
-      "source_sha256": "2094da7da6ca78a43a4a9a1e4448bd475947360a2a42fe766d518789ad4b7d9f",
+      "source_sha256": "9f8e01e88b74ca63710830b1cc20519857392088070b19780053ab1223a8b0fd",
       "source_lines": 129,
-      "reader_sha256": "2cbee031121d380df439522b80edaa618783b2cf839d73151aeb5d7b3c2de7b3",
+      "reader_sha256": "95c8cdff96fdd821d0ad48b87b0ec6ff63cd7d0ada318d206f82461acc36a05b",
       "reader_lines": 96,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/receipt.json",
-      "source_sha256": "b8baac2ce76fa9b95de2762ea7df5cef504f455b33b072e6d42dc0977411e95d",
-      "source_lines": 3130,
-      "reader_sha256": "d62cb7a4a0f56a922b8591f2e91a28101661976d375713690b898065c589c673",
+      "source_sha256": "18bd9db9fe67e1e3c676428b02d66bd7b4f0725ab08aa5323c0386297b72822a",
+      "source_lines": 3131,
+      "reader_sha256": "02038769c6494cb7780f7bfd66a205b1ae9b5749774b0a594c1d841fd039a5f7",
       "reader_lines": 2539,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },

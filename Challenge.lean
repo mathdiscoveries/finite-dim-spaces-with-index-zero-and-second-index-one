@@ -59,12 +59,13 @@ theorem numericalRadius_le_infDist (T : X →L[ℝ] X) :
     numericalRadius T ≤ Metric.infDist T (skewHermitian X) := by
   sorry
 
-/-- In finite dimension, `n(X) = 0` exactly when `Z(X) ≠ {0}`. -/
+/-- On a nonzero finite-dimensional real normed space, `n(X) = 0` exactly when `Z(X) ≠ {0}`. -/
 theorem numericalIndex_eq_zero_iff [FiniteDimensional ℝ X] [Nontrivial X] :
     numericalIndex X = 0 ↔ skewHermitian X ≠ {0} := by
   sorry
 
-/-- `n'(X) = 1` exactly when `v(T) = dist(T, Z(X))` for every operator `T`. -/
+/-- On a nonzero real normed space, `n'(X) = 1` exactly when `v(T) = dist(T, Z(X))` for every
+operator `T`. -/
 theorem secondNumericalIndex_eq_one_iff [Nontrivial X] :
     secondNumericalIndex X = 1 ↔
       ∀ T : X →L[ℝ] X, numericalRadius T = Metric.infDist T (skewHermitian X) := by
