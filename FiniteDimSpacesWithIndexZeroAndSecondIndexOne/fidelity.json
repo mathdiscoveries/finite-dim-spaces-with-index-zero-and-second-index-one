@@ -14,7 +14,7 @@
   "claims": [
     {
       "claim_id": "first-index-zero",
-      "informal_statement": "In finite dimension, `n(X) = 0` exactly when `Z(X) ≠ {0}`.",
+      "informal_statement": "On a nonzero finite-dimensional real normed space (`[Nontrivial X]`, `[FiniteDimensional ℝ X]`), `n(X) = 0` exactly when `Z(X) ≠ {0}`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
@@ -36,7 +36,7 @@
     },
     {
       "claim_id": "second-index-one",
-      "informal_statement": "`n'(X) = 1` exactly when `v(T) = dist(T, Z(X))` for every operator `T`.",
+      "informal_statement": "On a nonzero real normed space (`[Nontrivial X]`), `n'(X) = 1` exactly when `v(T) = dist(T, Z(X))` for every operator `T`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,

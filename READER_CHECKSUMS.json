@@ -4,9 +4,9 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "source_sha256": "489fbdd8f0fb476cbc4a07ad2b04da117a3fc8f4a5396acdc588c6195904c389",
+      "source_sha256": "acaf3fee916bba0e13e5b4fc5d37e209f3008ebe47d4a55c8c1fb4cc5aecc86b",
       "source_lines": 57,
-      "reader_sha256": "8043cc6fadefbc1df9e39f499058e2ed29aa0f8100c21715ca48ab7b7a887bb3",
+      "reader_sha256": "8e71e3d57d833ca581a5c6f48e605a318f528ed7cd36effa28a2929e375d374f",
       "reader_lines": 82,
       "summary": "standalone reader metadata export"
     },
@@ -1180,7 +1180,7 @@
       "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/fidelity.json",
       "source_sha256": "2094da7da6ca78a43a4a9a1e4448bd475947360a2a42fe766d518789ad4b7d9f",
       "source_lines": 129,
-      "reader_sha256": "06be0dd664ac67e1facda61ab61d4f1643da720792897983d728fe7960880a40",
+      "reader_sha256": "2cbee031121d380df439522b80edaa618783b2cf839d73151aeb5d7b3c2de7b3",
       "reader_lines": 96,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
@@ -1202,9 +1202,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "f43f9e1a151d2fcbec3eb7d0cf4a6e4623703fc7bd9cd189b692f3df4b807bad",
+      "source_sha256": "621ef5e343f605bee73d6ee4bc7863f25c6f22daf2fe171e8c8d0f5917dc4d90",
       "source_lines": 196,
-      "reader_sha256": "ef2a189bac9360e84deac7ebf8610335af32088c5859d2586f7b8dfbe4081a39",
+      "reader_sha256": "624de6d146768b3e1edb54f49023fa1c74af3a64b6550d5d1407396b2cfa89a6",
       "reader_lines": 196,
       "summary": "standalone reader metadata export"
     },
