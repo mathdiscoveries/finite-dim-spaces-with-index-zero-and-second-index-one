@@ -1178,16 +1178,16 @@
     },
     {
       "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/fidelity.json",
-      "source_sha256": "98b57b37de8079f2e608c44686393243da349b0c93e06b1d2166904acba16025",
-      "source_lines": 195,
-      "reader_sha256": "1a96be68e0fca41f74e4f5a6d7d4f52d53e38f9f7a31a67e68451fa860345131",
-      "reader_lines": 92,
+      "source_sha256": "2094da7da6ca78a43a4a9a1e4448bd475947360a2a42fe766d518789ad4b7d9f",
+      "source_lines": 129,
+      "reader_sha256": "06be0dd664ac67e1facda61ab61d4f1643da720792897983d728fe7960880a40",
+      "reader_lines": 96,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/receipt.json",
-      "source_sha256": "cfc37c7f53651f5ce04274ee3aa0961f02cae9000a102817c9109baf78b7c89b",
-      "source_lines": 3128,
+      "source_sha256": "b8baac2ce76fa9b95de2762ea7df5cef504f455b33b072e6d42dc0977411e95d",
+      "source_lines": 3130,
       "reader_sha256": "d62cb7a4a0f56a922b8591f2e91a28101661976d375713690b898065c589c673",
       "reader_lines": 2539,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
@@ -1202,7 +1202,7 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "19259494f7244f47b2f7b375d53973153ed9a1bea4805e54cfc7a6545117c8b7",
+      "source_sha256": "f43f9e1a151d2fcbec3eb7d0cf4a6e4623703fc7bd9cd189b692f3df4b807bad",
       "source_lines": 196,
       "reader_sha256": "ef2a189bac9360e84deac7ebf8610335af32088c5859d2586f7b8dfbe4081a39",
       "reader_lines": 196,
