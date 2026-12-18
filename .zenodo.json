@@ -53,6 +53,11 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "https://doi.org/10.1112/jlms/s2-3.4.717",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
       "identifier": "https://doi.org/10.1093/qmath/has050",
       "relation": "references",
       "resource_type": "publication-article"

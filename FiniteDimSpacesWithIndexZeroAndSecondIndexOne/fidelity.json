@@ -58,7 +58,7 @@
     },
     {
       "claim_id": "R13",
-      "informal_statement": "Remark 13: in finite dimension, if `n'(X) = 1`, `x` is extreme in the closed unit ball `B`, `f` is extreme in `B*`, and the linear isometry `g` satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`, then `f (g x) = ±1`.",
+      "informal_statement": "Remark 13: in finite dimension, if `n'(X) = 1`, `x` is extreme in the closed unit ball `B`, `f` is extreme in `B*`, and the linear isometry `g` satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`, then `f (g x) = ±1` (recovering McGregor's classical `|f(x)| = 1` extreme-pair criterion when `Z(X) = {0}` and `g = id`, while handling critical pairs when `Z(X)` can be nonzero).",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
