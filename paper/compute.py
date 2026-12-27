@@ -438,7 +438,7 @@ def algebras():
         ("su2 on C2", su2, (su2[0], 1), None),
         ("u2 on C2", u2, (h1, 1), None),
         ("so4 on R4", so4, (h1, 1), None),
-        ("so4 on Sym2 R4", s4, (lin((2, sym2(h1))), 4), (lin((1, sym2(h1)), (1, sym2(h2))), 2)),
+        ("so4 on Sym2 R4", s4, (lin((2, sym2(h1))), 4), (lin((2, sym2(h1))), 2)),
         ("so5 on R5", so5, (elem(5, 0, 1), 1), None),
     ]
 
@@ -487,7 +487,7 @@ def main() -> None:
             record(
                 f"key_lemma_short_neg_ctrl:{name}",
                 not key_lemma_holds(gens, short_pick[0], short_pick[1]),
-                "non-maximal weight must fail key lemma",
+                "lower frequency of the same operator must fail key lemma",
             )
     em.emit("n_algebras", n_alg, note="matrix Lie-algebra representations checked for the key lemma")
     em.emit("n_algebras_short", n_alg_short, note="representations with a shorter-weight negative control")

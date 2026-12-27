@@ -11,7 +11,7 @@
       "ok": true
     },
     {
-      "detail": "non-maximal weight must fail key lemma",
+      "detail": "lower frequency of the same operator must fail key lemma",
       "name": "key_lemma_short_neg_ctrl:so3 on Sym2 R3",
       "ok": true
     },
@@ -21,7 +21,7 @@
       "ok": true
     },
     {
-      "detail": "non-maximal weight must fail key lemma",
+      "detail": "lower frequency of the same operator must fail key lemma",
       "name": "key_lemma_short_neg_ctrl:so3 on R3 + Sym2 R3",
       "ok": true
     },
@@ -46,7 +46,7 @@
       "ok": true
     },
     {
-      "detail": "non-maximal weight must fail key lemma",
+      "detail": "lower frequency of the same operator must fail key lemma",
       "name": "key_lemma_short_neg_ctrl:so4 on Sym2 R4",
       "ok": true
     },
