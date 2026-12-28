@@ -8,7 +8,8 @@ module
 public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Tools
 public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Scalar
 
-/-! Primal face rigidity: the face `F_h = {y}` is a singleton.
+/-! Primal face rigidity in a nonzero finite-dimensional real normed space with `n'(X) = 1`.
+The face `F_h` defined below is `{y}`.
 
 Let `y` be normal for a frame and `h = Q y`. If the face `{z ∈ B : h z = 1}` had a second point,
 a functional `k` would take the values `±1` at two points `x⁺`, `x⁻` of the face, with `|k| ≤ 1`
@@ -16,8 +17,10 @@ on the face. The states `(x±, h)` and the key lemma of the frame make
 `u = (x⁺ ⊗ Q (c y + σ Jy) + x⁻ ⊗ Q (c y - σ Jy)) / 2` vanish on `Z(X)`, so `n'(X) = 1` gives
 `v(T_a) ≥ √(1 + a²)` for `T_a z = h(z) y + a k(z) Jy`. A state attaining `v(T_a)`, the scalar
 lemma, the norm comparison and consequence (S) of Step 4 then give an inequality that fails for
-the explicit small `δ` and `a` chosen below. The sign of the state is fixed by `z ↦ -z` and
-`(z, κ) ↦ (-z, -κ)`, so Step 5(iii) is not used. The helper lemmas live in `Frame.Step6`. -/
+the explicit small `δ` and `a` chosen below. Starting from the attaining state, we adjust the
+signs using `z ↦ -z` and `(z, κ) ↦ (-z, -κ)`. The ball bounds and `κ (S z) = 0` survive these
+changes even though `κ z` may change sign. We do not use Step 5(iii).
+The helper lemmas live in `Frame.Step6`. -/
 
 @[expose] public section
 
@@ -333,7 +336,8 @@ theorem upper_false [FiniteDimensional ℝ X] {F : Frame X} {y : X} (hy : F.IsNo
 
 end Step6
 
-/-- **Step 6** (route D3). When `n'(X) = 1`, the face of `h = Q y` is `{y}`. -/
+/-- **Step 6** (route D3). In a nonzero finite-dimensional real normed space with `n'(X) = 1`,
+if `y` is normal for a frame, the face of `h = Q y` is `{y}`. -/
 theorem eq_of_Q_eq_one [FiniteDimensional ℝ X] [Nontrivial X]
     (hv : secondNumericalIndex X = 1) (F : Frame X) {y : X} (hy : F.IsNormal y)
     {z : X} (hz : ‖z‖ ≤ 1) (hz1 : F.Q y z = 1) : z = y := by

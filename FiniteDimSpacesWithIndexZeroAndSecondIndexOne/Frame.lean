@@ -15,9 +15,9 @@ public import Mathlib.Tactic.Module
 
 A `Frame` bundles what Steps 2 to 4 provide: an `Iso`-invariant inner product `Q` for which
 `Z(X)` is skew, an operator `S ∈ Z(X)` of top frequency `ω` with the key lemma on its top
-space `W = {x : S² x = -ω² x}`, and the norm-one maps `P` and `P ± ε S (1 - P)` of Step 4.
-`y` maximizes `Q` on `B ∩ W`, and `Q`
-is scaled so that `Q y y = 1`. Then `Jy = ω⁻¹ S y` is a `Q`-unit vector orthogonal to `y`,
+space `W = {x : S² x = -ω² x}`, and the contractive maps `P` and `P ± ε S (1 - P)` of Step 4.
+In finite dimension, given a nonzero vector in `W`, choose `y` maximizing `Q(x,x)` on `B ∩ W`
+and scale `Q` so that `Q y y = 1`. Then `Jy = ω⁻¹ S y` is a `Q`-unit vector orthogonal to `y`,
 the rotations `c y + σ Jy` with `c² + σ² = 1` are images of `y` under isometries, and the
 functionals `h = Q y` and `h' = Q (Jy)` satisfy `h² + h'² ≤ 1` on `B`. -/
 
@@ -153,7 +153,8 @@ theorem isClosed_isTop : IsClosed {x : X | F.IsTop x} :=
 theorem continuous_Q_self : Continuous fun x => F.Q x x :=
   F.Q.continuous.clm_apply continuous_id
 
-/-- **Step 5.** After scaling `Q`, some `y` of the top space is normal. -/
+/-- **Step 5.** In finite dimension, if the top space contains a nonzero vector, some `y` in it
+is normal after scaling `Q`. -/
 theorem exists_isNormal [FiniteDimensional ℝ X] (hW : ∃ x, x ≠ 0 ∧ F.IsTop x) :
     ∃ c : ℝ, ∃ hc : 0 < c, ∃ y, (F.scale c hc).IsNormal y := by
   obtain ⟨x0, hx0, hx0W⟩ := hW

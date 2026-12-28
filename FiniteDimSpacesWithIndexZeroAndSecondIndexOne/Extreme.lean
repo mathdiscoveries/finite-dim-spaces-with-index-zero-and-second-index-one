@@ -10,8 +10,9 @@ public import Mathlib.Analysis.Convex.Combination
 public import Mathlib.Analysis.Convex.Extreme
 public import Mathlib.Analysis.LocallyConvex.SeparatingDual
 
-/-! Extreme rank-one tensors: for `x` extreme in the unit ball `B` of `X`
-and `f` extreme in the unit ball `B*` of `X*`, the functional `x ⊗ f` is extreme in `B_π`.
+/-! Extreme rank-one tensors in a nonzero finite-dimensional real normed space `X`.
+For `x` extreme in its unit ball `B` and `f` extreme in the dual unit ball `B*`, the functional
+`x ⊗ f` is extreme in `B_π`.
 
 If `x ⊗ f = Σ λᵢ xᵢ ⊗ fᵢ` (a convex combination, `‖xᵢ‖, ‖fᵢ‖ ≤ 1`), pick `y ∈ B` with
 `f y = 1`; testing on the operators `z ↦ ψ z • y` gives `x = Σ λᵢ fᵢ(y) xᵢ`, so
@@ -193,8 +194,8 @@ theorem tensor_eq_of_sum [FiniteDimensional ℝ X] [Nontrivial X] {x : X} {f : S
   rw [tensor_apply, tensor_apply, hxs', hfs', smul_apply, map_smul, map_smul,
     smul_eq_mul, smul_eq_mul, ← mul_assoc, hsq', one_mul]
 
-/-- **Step 1, extreme tensors.** `x ⊗ f` is extreme in `B_π` when `x` and `f` are extreme in
-the unit balls. -/
+/-- **Step 1, extreme tensors.** In a nonzero finite-dimensional real normed space, `x ⊗ f` is
+extreme in `B_π` when `x` and `f` are extreme in the primal and dual unit balls respectively. -/
 theorem tensor_mem_extremePoints_projBall [FiniteDimensional ℝ X] [Nontrivial X] {x : X}
     {f : StrongDual ℝ X} (hx : x ∈ (Metric.closedBall (0 : X) 1).extremePoints ℝ)
     (hf : f ∈ (Metric.closedBall (0 : StrongDual ℝ X) 1).extremePoints ℝ) :

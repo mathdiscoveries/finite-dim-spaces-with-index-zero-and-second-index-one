@@ -11,10 +11,10 @@ public import Mathlib.Tactic.Positivity
 
 /-! The scalar variational lemma for rank-two operators, with explicit constants.
 
-A state that nearly attains `v(T_a) ≥ √(1 + a²)` for the rank-two operator `T_a` of Steps 6 and 7
-gives numbers `p, q ∈ [0, 1/2]`, `t, τ` with `|τ| ≤ 1 + δ`, `t² ≤ 2p` and
-`(1 - p)(1 - q) + a τ t ≥ √(1 + a²)`. Then `p` and `q` are of order `a²`, `|t| ≥ a/2`, and
-`2p - t²` is small against `a²`. The bound `ρ² = a²/2 + 8δ` is written out. -/
+Steps 6 and 7 start with a state attaining the numerical radius and use sign changes to obtain
+the scalar lower bound. Assume `0 < a ≤ 1/2`, `0 ≤ δ ≤ 1/16`, `p, q ∈ [0, 1/2]`, `|τ| ≤ 1 + δ`,
+`t² ≤ 2p` and `(1 - p)(1 - q) + a τ t ≥ √(1 + a²)`. Then `p ≤ 9a²/8`, `|t| ≥ a/2` and both
+`q` and `2p - t²` are at most `a²(a²/2 + 8δ)`. -/
 
 @[expose] public section
 

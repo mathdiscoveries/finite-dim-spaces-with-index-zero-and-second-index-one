@@ -13,6 +13,7 @@ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 /-! Rotations on a frequency eigenspace of a skew-Hermitian operator.
 
+Work in a finite-dimensional real normed space with a real-linear operator `S`.
 If `S (S v) = -m ^ 2 • v` with `m ≠ 0` then
 `e^{tS} v = cos (t m) • v + (sin (t m) / m) • S v`: the right side `c t` solves `c' = S c`, so
 `e^{-tS} (c t)` has derivative zero and equals `c 0 = v`. If `S v = 0` then `e^{tS} v = v`. -/

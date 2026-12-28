@@ -78,9 +78,9 @@ theorem normFromInnerProduct_of_numericalIndex_eq_zero [FiniteDimensional ℝ X]
     NormFromInnerProduct X := by
   sorry
 
-/-- Remark 13 (critical values at extreme points): if `n'(X) = 1`, `x` is extreme in `B`, `f` is
-extreme in `B*`, and the linear isometry `g` satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`,
-then `f (g x) = ±1`. -/
+/-- Remark 13 (critical values at extreme points) in a finite-dimensional real normed space.
+If `n'(X) = 1`, `x` is extreme in `B`, `f` is extreme in `B*`, and the linear isometry `g`
+satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`, then `f (g x) = ±1`. -/
 theorem apply_eq_one_or_of_forall_skewHermitian [FiniteDimensional ℝ X]
     (h1 : secondNumericalIndex X = 1) {x : X}
     (hx : x ∈ (Metric.closedBall (0 : X) 1).extremePoints ℝ) {f : StrongDual ℝ X}

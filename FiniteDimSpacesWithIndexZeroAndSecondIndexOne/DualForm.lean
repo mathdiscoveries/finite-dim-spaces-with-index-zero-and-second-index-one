@@ -19,8 +19,9 @@ public import Mathlib.Topology.Algebra.Group.Pointwise
 On `L(X)` write `(x ⊗ f)(T) = f (T x)`. Let `B_π` be the convex hull of the `x ⊗ f` with
 `‖x‖, ‖f‖ ≤ 1`, `St` the set of `x ⊗ f` with `(x, f)` a state, and `Z(X)^⊥` the functionals on
 `L(X)` vanishing on `Z(X)`. The numerical radius is the support function of the absolutely convex
-hull `aconv(St) = conv(St ∪ -St)`, and `dist(·, Z(X))` that of `B_π ∩ Z(X)^⊥`. Hence, in finite
-dimension, `n'(X) = 1` if and only if `B_π ∩ Z(X)^⊥ = aconv(St)`; the inclusion `⊇` always
+hull `aconv(St) = conv(St ∪ -St)`, and `dist(·, Z(X))` that of `B_π ∩ Z(X)^⊥`. Hence, for a nonzero
+finite-dimensional real normed space `X`, `n'(X) = 1` if and only if
+`B_π ∩ Z(X)^⊥ = aconv(St)`; the inclusion `⊇` always
 holds. Along the way: `B_π` is the closed unit ball of the dual of `L(X)`. -/
 
 @[expose] public section
@@ -248,8 +249,8 @@ theorem exists_mem_projBall_apply_eq_infDist (T : X →L[ℝ] X) :
   · rw [hu, hgT]
     exact QuotientAddGroup.norm_mk (S := (skewSubmodule X).toAddSubgroup) T
 
-/-- **The shared dual form.** In finite dimension, `n'(X) = 1` if and only if
-`B_π ∩ Z(X)^⊥ = aconv(St)`. -/
+/-- **The shared dual form.** For a nonzero finite-dimensional real normed space `X`,
+`n'(X) = 1` if and only if `B_π ∩ Z(X)^⊥ = aconv(St)`. -/
 theorem secondNumericalIndex_eq_one_iff_dualForm [Nontrivial X] :
     secondNumericalIndex X = 1 ↔ projBall X ∩ skewAnnihilator X = absConvStates X := by
   rw [secondNumericalIndex_eq_one_iff]

@@ -11,9 +11,9 @@ public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 public import Mathlib.Analysis.Calculus.Deriv.Comp
 public import Mathlib.Analysis.Calculus.FDeriv.Linear
 
-/-! Extreme-pair orbit attainment (claim (A)): when `n'(X) = 1`, for `x`
-extreme in the unit ball `B` and `f` extreme in the dual ball `B*`, some isometry `g` has
-`f (g x) = ±1`.
+/-! Extreme-pair orbit attainment (claim (A)) in a nonzero finite-dimensional real normed
+space with `n'(X) = 1`. For every `x` extreme in the unit ball `B` and `f` extreme in the dual
+ball `B*`, some linear isometry `g` satisfies `f (g x) = ±1`.
 
 Take `g` maximizing `f (g x)` over the compact set `Iso(X)`. For `S ∈ Z(X)` the curve
 `t ↦ e^{tS} g` stays in `Iso(X)`, so `t ↦ f (e^{tS} g x)` has a local maximum at `0` and its
@@ -77,8 +77,9 @@ theorem apply_apply_eq_zero_of_isMaxOn [FiniteDimensional ℝ X] {x : X} {f : St
   rw [hL, zero_smul, NormedSpace.exp_zero, one_mul, ContinuousLinearMap.mul_apply] at h0
   exact h0
 
-/-- **Claim (A).** If `n'(X) = 1`, `x` is extreme in `B` and `f` extreme in `B*`, then some
-isometry `g` has `f (g x) = 1` or `f (g x) = -1`. -/
+/-- **Claim (A).** In a nonzero finite-dimensional real normed space with `n'(X) = 1`,
+if `x` is extreme in `B` and `f` extreme in `B*`, then some linear isometry `g` satisfies
+`f (g x) = 1` or `f (g x) = -1`. -/
 theorem exists_mem_isometries_apply_eq_one_or [FiniteDimensional ℝ X] [Nontrivial X]
     (hv : secondNumericalIndex X = 1) {x : X}
     (hx : x ∈ (Metric.closedBall (0 : X) 1).extremePoints ℝ) {f : StrongDual ℝ X}

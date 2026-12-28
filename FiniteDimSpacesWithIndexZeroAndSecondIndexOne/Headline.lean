@@ -16,9 +16,11 @@ public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Step7
 
 * Invariant: an `Iso(X)`-invariant inner product `Q`, for which every `S ∈ Z(X)` is skew.
 * Key (Steps 2 and 3): an operator `S ∈ Z(X)` of top frequency `ω` and the key lemma.
-* Projection (Step 4): the norm-one maps `P` and `P ± ε S (1 - P)`.
-* Frame (Step 5): after scaling `Q`, a normal vector `y` of the top space.
-* Step6 and Step7: the faces `F_h` and `F*_y` are the points `y` and `h = Q y`.
+* Projection (Step 4): the contractive maps `P` and `P ± ε S (1 - P)`.
+* Frame (Step 5): the nonzero top vector from Key allows us to scale `Q` and choose a normal
+  vector `y` in the top space.
+* Step6 and Step7: for this `y` and `h = Q y`, the hypothesis `n'(X) = 1` gives `F_h = {y}`
+  and `F*_y = {h}`.
 * Assembly (Step 8): the norm comes from `Q`. -/
 
 @[expose] public section

@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Finite-dimensional real Banach spaces with numerical index zero and second numerical index one are Euclidean"
-  description: "Let X be a nonzero finite-dimensional real Banach space with n(X) = 0 and n'(X) = 1: X has a nonzero skew-Hermitian operator, and every operator's numerical radius equals its distance to Z(X). We prove X is Euclidean, settling Problem 10.5 of Kim, Lee, Martín and Merí (Problem 9.5 in their 2017 revision) in finite dimensions; infinite dimensions are not treated. The proof selects S in Z(X) of top frequency w, shows T(Sx) lies in Z(X)x + R x for T in Z(X) and S^2 x = -w^2 x, averages the signed isometries (-1)^j exp((j pi/w)S) into a contractive projection, and exposes single points of both unit balls. Separately, under finite dimension and n'(X) = 1 (Remark 13, extending McGregor's Z(X) = {0} extreme-pair criterion to possibly nonzero Z(X)), if x, f are extreme in the primal/dual unit balls and an isometry g obeys f(S(gx)) = 0 for all S in Z(X), then f(gx) = ±1. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one"
+  description: "Let X be a nonzero finite-dimensional real Banach space with n(X) = 0 and n'(X) = 1: X has a nonzero skew-Hermitian operator, and every operator's numerical radius equals its distance to Z(X). We prove X is Euclidean, settling Problem 10.5 of Kim, Lee, Martín and Merí (Problem 9.5 in their 2017 revision) in finite dimensions; infinite dimensions are not treated. The proof selects S in Z(X) of top frequency w, shows T(Sx) lies in Z(X)x + R x for T in Z(X) and S^2 x = -w^2 x, averages the signed isometries (-1)^j exp((j pi/w)S) into a contractive projection, and exposes single points of both unit balls. Separately, Remark 13 extends the necessary extreme-pair condition of McGregor to possibly nonzero Z(X). On a finite-dimensional real normed space with n'(X) = 1, if x and f are extreme in the primal and dual unit balls and a linear isometry g of X satisfies f(S(gx)) = 0 for all S in Z(X), then f(gx) = ±1. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -33,9 +33,9 @@ sources:
     id: "https://arxiv.org/abs/1604.06198"
     type: paper
     location: "Proc. Roy. Soc. Edinburgh Sect. A 150 (2020), no. 2, 1003-1051 (doi:10.1017/prm.2018.75)"
-    relationship: background
+    relationship: formalizes
     author_endorsement: not-contacted
-    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Definitions of v, Z(X), n(X), n'(X) . Theorem 3.3 : Hilbert spaces have n' = 1. Example 5.6 : H (+)_inf W and H (+)_1 W have n' < 1 for dim H >= 2, W nontrivial. Example 5.11 : dimension two."
+    note: "`secondNumericalIndex_of_inner` formalizes the assertion of KLMM Theorem 3.3 that every nonzero real Hilbert space `H` has `n'(H) = 1`. Its proof uses `numericalRadius_eq_infDist_of_inner` and `secondNumericalIndex_eq_one_iff`. The paper also poses Problem 10.5 and supplies the definitions of `v`, `Z(X)`, `n(X)` and `n'(X)`. Example 5.6 gives `n' < 1` for `H ⊕_∞ W` and `H ⊕_1 W` when `H` is a real Hilbert space of dimension at least two and `W` is a nonzero real Banach space. Example 5.11 treats dimension two."
   - title: "Finite-dimensional Banach spaces with numerical index zero"
     authors:
       - "M. Martín"
@@ -53,9 +53,9 @@ sources:
     id: "https://doi.org/10.1112/jlms/s2-3.4.717"
     type: paper
     location: "J. London Math. Soc. (2) 3 (1971), 717-721"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Unread closed journal; bibliographic metadata verified via Crossref and cited via Kim-Lee-Martín-Merí (2020) and arXiv:2604.03690. Classical characterization of finite-dimensional spaces with n(X) = 1 (|f(x)| = 1 for every primal/dual extreme pair). When Z(X) = {0}, n'(X) = n(X) and the annihilation premise holds automatically, so Remark 13 with g = id recovers McGregor's conclusion; Remark 13 handles critical pairs when Z(X) can be nonzero."
+    note: "Unread closed journal; bibliographic metadata verified via Crossref and cited via Kim-Lee-Martín-Merí (2020) and arXiv:2604.03690. Remark 13 (`apply_eq_one_or_of_forall_skewHermitian`) extends the necessary direction of McGregor's finite-dimensional `n(X) = 1` characterization to critical pairs on finite-dimensional real normed spaces with `n'(X) = 1`. When `Z(X) = {0}`, `n'(X) = n(X)` and the annihilation hypothesis holds automatically, so taking `g = id` gives `|f(x)| = 1` for every primal and dual extreme pair."
   - title: "Functional Hilbertian sums"
     authors:
       - "H. P. Rosenthal"
@@ -148,7 +148,7 @@ sources:
     location: "arXiv:2306.02638 (2023)"
     relationship: background
     author_endorsement: not-contacted
-    note: "Related prior work logged in the literature search (grepped in full; characterizes Hilbert spaces via Birkhoff-James orthogonality without Z(X))."
+    note: "Related prior work logged in the literature search (grepped in full; proves the Hilbert-space implication in Corollary 4.2 and discusses the finite-dimensional inner-product characterization of Benítez, Fernández, and Soriano via Birkhoff-James orthogonality, without Z(X))."
   - title: "On the simultaneous zero inclusion property and characterization of Inner product space"
     authors:
       - "S. Ghosh"
@@ -157,7 +157,66 @@ sources:
     location: "arXiv:2610.13378 (2026)"
     relationship: background
     author_endorsement: not-contacted
-    note: "Related prior work logged in the literature search (grepped; characterizes smooth almost-LUR inner product spaces via simultaneous zero inclusion, without Z(X) or quotient distance)."
+    note: "Related prior work logged in the literature search (grepped; characterizes smooth almost-LUR inner product spaces of dimension at least 3 via simultaneous zero inclusion, without Z(X) or quotient distance)."
+  - title: "Convex-transitive characterizations of Hilbert spaces"
+    authors:
+      - "Jarno Talponen"
+    id: "https://doi.org/10.1017/S0308210507000856"
+    type: paper
+    location: "Proceedings of the Royal Society of Edinburgh, Section A (2009)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The literature search considered the abstract for its Hilbert space criteria under convex transitivity. Preprint: arXiv:0705.2526 (https://arxiv.org/abs/0705.2526)."
+  - title: "Polar orbitopes"
+    authors:
+      - "Leonardo Biliotti"
+      - "Alessandro Ghigi"
+      - "Peter Heinzner"
+    id: "https://doi.org/10.4310/CAG.2013.v21.n3.a5"
+    type: paper
+    location: "Communications in Analysis and Geometry (2013)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The literature search identified this paper on convex hulls of orbits of polar representations from its title and a search excerpt. Preprint: arXiv:1206.5717 (https://arxiv.org/abs/1206.5717)."
+  - title: "The Lie algebra of a Banach space"
+    authors:
+      - "Haskell Rosenthal"
+    id: "https://doi.org/10.1007/BFb0074702"
+    type: paper
+    location: "Banach Spaces, Lecture Notes in Mathematics 1166 (1985)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The literature search identified this chapter on Banach space Lie algebras but could not access the full text."
+  - title: "Norm inequalities in L(X) and a geometric constant"
+    authors:
+      - "Pintu Bhunia"
+      - "Arpita Mal"
+    id: "https://doi.org/10.1007/s43037-024-00342-0"
+    type: paper
+    location: "Banach Journal of Mathematical Analysis (2024)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The literature search examined an abstract excerpt and the reference list for connections with numerical index theory."
+  - title: "The group of isometries and the structure of a finite-dimensional Banach space"
+    authors:
+      - "Ivan Vidav"
+    id: "https://doi.org/10.1016/0024-3795(76)90069-0"
+    type: paper
+    location: "Linear Algebra and its Applications (1976)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The literature search traced this work on isometry groups through Rosenthal’s Functional Hilbertian sums, p. 445. The original article was unavailable in that search."
+  - title: "Orbitopes"
+    authors:
+      - "Raman Sanyal"
+      - "Frank Sottile"
+      - "Bernd Sturmfels"
+    id: "https://doi.org/10.1112/S002557931100132X"
+    type: paper
+    location: "Mathematika (2011)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The literature search identified this work on convex hulls of group orbits from its title and a search excerpt. Preprint: arXiv:0911.5436 (https://arxiv.org/abs/0911.5436)."
 
 related_formalizations: []
 
@@ -172,14 +231,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "The human author (Tyler B. Hughes) selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical verification was performed locally by the Lean 4 kernel, with an internal kernel comparison of the statement module against the proving library; independent Palomar Comparator verification takes place only after submission."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None."
@@ -202,4 +261,4 @@ alignment:
     - name: "normFromInnerProduct_of_numericalIndex_eq_zero"
       informal: "KLMM Problem 10.5 in finite dimensions: a nonzero finite-dimensional real normed space with `n(X) = 0` and `n'(X) = 1` has a norm that comes from an inner product."
     - name: "apply_eq_one_or_of_forall_skewHermitian"
-      informal: "Remark 13: in finite dimension, if `n'(X) = 1`, `x` is extreme in the closed unit ball `B`, `f` is extreme in `B*`, and the linear isometry `g` satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`, then `f (g x) = ±1` (recovering McGregor's classical `|f(x)| = 1` extreme-pair criterion when `Z(X) = {0}` and `g = id`, while handling critical pairs when `Z(X)` can be nonzero)."
+      informal: "Remark 13: in finite dimension, if `n'(X) = 1`, `x` is extreme in the closed unit ball `B`, `f` is extreme in `B*`, and the linear isometry `g` satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`, then `f (g x) = ±1` (recovering the necessary condition `|f(x)| = 1` in McGregor's characterization when `Z(X) = {0}` and `g = id`, while handling critical pairs when `Z(X)` can be nonzero)."

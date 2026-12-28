@@ -12,11 +12,15 @@ public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.QSpace
 
 /-! Shared variational and numerical-radius tools for the primal and dual face steps.
 
-* `exists_state_eq_numericalRadius` (A6): in finite dimension the numerical radius is attained.
+* `exists_state_eq_numericalRadius` (A6): on a nonzero finite-dimensional space the numerical
+  radius is attained at a state.
 * `half_add_le_numericalRadius`: when `n'(X) = 1`, an average of two rank-one functionals
   `x ⊗ f` with `‖x‖, ‖f‖ ≤ 1` that vanishes on `Z(X)` bounds `v(T)` from below.
-* `exists_nhds_face` (A5): near the face `{φ = 1}` of a compact set, `|k| ≤ 1 + δ`.
-* `exists_norm_le_sqrt_Q` (A1): the norm is bounded by a multiple of the `Q`-norm.
+* `exists_nhds_face` (A5): let `φ, k` be continuous with `φ ≤ 1` on a compact set and `|k| ≤ 1`
+  on its face `{φ = 1}`. For every `δ > 0`, `|k| ≤ 1 + δ` on the set wherever `φ` is sufficiently
+  close to `1`.
+* `exists_norm_le_sqrt_Q` (A1): in finite dimension, for a continuous positive definite symmetric
+  bilinear form `Q`, some `M > 0` satisfies `‖x‖ ≤ M √(Q(x,x))` for every `x`.
 * `Frame.eps_abs_le` (C3): consequence (S) of the Step 4 maps. -/
 
 @[expose] public section
@@ -38,7 +42,7 @@ theorem abs_apply_le {κ : StrongDual ℝ X} (hκ : ‖κ‖ ≤ 1) (v : X) : |�
     _ ≤ 1 * ‖v‖ := mul_le_mul_of_nonneg_right hκ (norm_nonneg _)
     _ = ‖v‖ := one_mul _
 
-/-- **A6.** In finite dimension the numerical radius is attained at a state. -/
+/-- **A6.** On a nonzero finite-dimensional space the numerical radius is attained at a state. -/
 theorem exists_state_eq_numericalRadius [FiniteDimensional ℝ X] [Nontrivial X]
     (T : X →L[ℝ] X) : ∃ z κ, IsState z κ ∧ |κ (T z)| = numericalRadius T := by
   let S0 : Set (X × StrongDual ℝ X) := {p | ‖p.1‖ = 1 ∧ ‖p.2‖ = 1 ∧ p.2 p.1 = 1}
@@ -86,8 +90,8 @@ theorem half_add_le_numericalRadius [Nontrivial X] (hv : secondNumericalIndex X 
   rw [← (secondNumericalIndex_eq_one_iff.mp hv) T, happ] at this
   exact this
 
-/-- **A5.** Near the face `{φ = 1}` of a compact set on which `φ ≤ 1`, a continuous `k` with
-`|k| ≤ 1` on the face stays below `1 + δ`. -/
+/-- **A5.** Let `φ, k` be continuous with `φ ≤ 1` on a compact set and `|k| ≤ 1` on its face
+`{φ = 1}`. For every `δ > 0`, `|k| ≤ 1 + δ` on the set wherever `φ` is sufficiently close to `1`. -/
 theorem exists_nhds_face {E : Type*} [TopologicalSpace E] {K : Set E} (hK : IsCompact K)
     {φ k : E → ℝ} (hφ : Continuous φ) (hk : Continuous k) (hφ1 : ∀ z ∈ K, φ z ≤ 1)
     (hface : ∀ z ∈ K, φ z = 1 → |k z| ≤ 1) {δ : ℝ} (hδ : 0 < δ) :
@@ -114,7 +118,8 @@ theorem exists_nhds_face {E : Type*} [TopologicalSpace E] {K : Set E} (hK : IsCo
     have : φ z ≤ φ z0 := hmax (show z ∈ Kδ from ⟨hz, hc.le⟩)
     linarith
 
-/-- **A1.** The norm is bounded by a multiple of the `Q`-norm. -/
+/-- **A1.** In finite dimension the norm is bounded by a multiple of the norm induced by any
+continuous positive definite symmetric bilinear form `Q`. -/
 theorem exists_norm_le_sqrt_Q [FiniteDimensional ℝ X] (P : PosForm X) :
     ∃ M : ℝ, 0 < M ∧ ∀ x, ‖x‖ ≤ M * Real.sqrt (P.Q x x) := by
   let E : QSpace P →L[ℝ] X :=

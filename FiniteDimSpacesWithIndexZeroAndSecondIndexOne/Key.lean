@@ -21,9 +21,11 @@ public import Mathlib.Topology.Order.Compact
   with inverse `e^{-tS}`, a state `(x, f)` gives the state `(g⁻¹ x, f ∘ g)`, so `g S' g⁻¹ ∈ Z`;
   the derivative at `0` of `t ↦ e^{tS} S' e^{-tS}` is `[S, S']`, a limit of slopes in the closed
   subspace `Z`.
-* B2: with `N(T) = Σᵢ Q (T bᵢ) (T bᵢ)` over a basis `b`, the ratio `Q (T x) (T x) / (N(T) Q(x,x))`
-  is maximal over `Z × X` at some `(S, x₀)`; with `ω² = m N(S)` the vector `x₀` satisfies
-  `S² x₀ = -ω² x₀` (a positive semidefinite form vanishing at `x₀` vanishes against `x₀`).
+* B2: in finite dimension assume `Z(X) ≠ {0}` and take an inner product `Q` for which all
+  operators in `Z(X)` are skew. Set `N(T) = Σᵢ Q (T bᵢ) (T bᵢ)` over a basis `b`. The ratio
+  `Q (T x) (T x) / (N(T) Q(x,x))` over nonzero `T ∈ Z(X)` and `x ≠ 0` has a positive maximum
+  `m` at `(S, x₀)`. Taking `ω > 0` with `ω² = m N(S)` gives `S² x₀ = -ω² x₀` (a positive
+  semidefinite form vanishing at `x₀` vanishes against `x₀`).
 * B4: first-order optimality of `S` in the direction `T ∈ Z`: `Q (S x) (T x) = c Q(x, x)` on
   `W = ker (S² + ω²)`.
 * B5 (key lemma): for `x ∈ W` and `T ∈ Z`, `T (S x) ∈ Z x + ℝ x`. On `X × X` with
@@ -214,8 +216,9 @@ theorem ratio_smul [FiniteDimensional ℝ X] (P : PosForm X) (T : X →L[ℝ] X)
       (a * b) ^ 2 * (hsForm P T T * P.Q x x) by ring]
   exact mul_div_mul_left _ _ (pow_ne_zero 2 (mul_ne_zero ha hb))
 
-/-- **B2.** An operator `S ∈ Z` and a constant `m > 0` with `Q (T x) (T x) ≤ m N(T) Q(x, x)` for
-all `T ∈ Z`, with equality for `S` at some `x ≠ 0`. -/
+/-- **B2.** In finite dimension with `Z ≠ {0}` and inner product `Q`, there are a nonzero
+`S ∈ Z` and `m > 0` with `Q (T x) (T x) ≤ m N(T) Q(x, x)` for all `T ∈ Z` and all `x`,
+with equality for `S` at some `x ≠ 0`. -/
 theorem exists_optimal [FiniteDimensional ℝ X] (P : PosForm X)
     (hZ : ∃ S ∈ skewHermitian X, S ≠ 0) :
     ∃ S ∈ skewHermitian X, ∃ m : ℝ, 0 < m ∧ 0 < hsForm P S S ∧
@@ -283,7 +286,8 @@ theorem exists_optimal [FiniteDimensional ℝ X] (P : PosForm X)
   exact ⟨p.1, (Set.mem_prod.mp hpK).1.1, ratio P p, hmpos, hsForm_pos P (hne p hpK).1, hbound,
     p.2, (hne p hpK).2, heq⟩
 
-/-- **B2(c).** Equality in `Q (S x) (S x) ≤ ω² Q(x, x)` at `x₀` forces `S² x₀ = -ω² x₀`. -/
+/-- **B2(c).** Suppose `S` is skew for the inner product `Q` and `Q (S x) (S x) ≤ c Q(x, x)`
+for all `x`. Equality at `x₀` forces `S² x₀ = -c x₀`. -/
 theorem eigen_of_eq (P : PosForm X) {S : X →L[ℝ] X}
     (hSk : ∀ x y, P.Q (S x) y = -P.Q x (S y)) {ω2 : ℝ}
     (hb : ∀ x, P.Q (S x) (S x) ≤ ω2 * P.Q x x) {x0 : X}
@@ -453,7 +457,10 @@ def pairEval (S : X →L[ℝ] X) (ω : ℝ) (x : X) : (X →L[ℝ] X) →ₗ[ℝ
 theorem pairEval_apply (S : X →L[ℝ] X) (ω : ℝ) (x : X) (T : X →L[ℝ] X) :
     pairEval S ω x T = (ω • T x, T (S x)) := rfl
 
-/-- **B5 (key lemma).** For `x` with `S² x = -ω² x` and `T ∈ Z`, `T (S x) ∈ Z x + ℝ x`. -/
+/-- **B5 (key lemma).** In finite dimension suppose every operator in `Z` is skew for the
+inner product `Q`, `S ∈ Z`, `ω > 0` and `Q(Sv,Sv) ≤ ω² Q(v,v)` for all `v`. Assume B4 on
+`W = ker (S² + ω² I)`, so for each `T ∈ Z` some `c` satisfies `Q(Sv,Tv) = c Q(v,v)` for
+all `v ∈ W`. Then `T (S x) ∈ Z x + ℝ x` for every `x ∈ W` and `T ∈ Z`. -/
 theorem key_lemma [FiniteDimensional ℝ X] (P : PosForm X)
     (hskew : ∀ S ∈ skewHermitian X, ∀ x y, P.Q (S x) y = -P.Q x (S y))
     {S : X →L[ℝ] X} (hS : S ∈ skewHermitian X) {ω : ℝ} (hω : 0 < ω)

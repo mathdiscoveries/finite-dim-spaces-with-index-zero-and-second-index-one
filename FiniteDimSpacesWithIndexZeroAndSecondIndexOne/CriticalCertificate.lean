@@ -8,8 +8,9 @@ module
 public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.CriticalValue
 
 /-! Remark 13 (critical values): the proof of claim (A) needs the maximality of `g` only to put
-`g x ⊗ f` in `Z(X)^⊥`. So if `n'(X) = 1`, `x` is extreme in `B`, `f` is extreme in `B*` and the
-linear isometry `g` satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`, then `f (g x) = ±1`.
+`g x ⊗ f` in `Z(X)^⊥`. In a finite-dimensional real normed space with `n'(X) = 1`,
+let `x` be extreme in `B` and `f` extreme in `B*`. If a linear isometry `g` satisfies
+`f (S (g x)) = 0` for every `S ∈ Z(X)`, then `f (g x) = ±1`.
 
 The statement carries no `Nontrivial` binder: on the zero space `n'(X) = 0`, so `n'(X) = 1`
 already rules it out. -/
@@ -40,8 +41,9 @@ theorem nontrivial_of_secondNumericalIndex_eq_one (h1 : secondNumericalIndex X =
     exact absurd (h1.symm.trans secondNumericalIndex_eq_zero_of_subsingleton) one_ne_zero
   · exact hX
 
-/-- **Remark 13.** If `n'(X) = 1`, `x` is extreme in `B`, `f` is extreme in `B*` and the
-linear isometry `g` satisfies `f (S (g x)) = 0` for every `S ∈ Z(X)`, then `f (g x) = ±1`. -/
+/-- **Remark 13.** In a finite-dimensional real normed space with `n'(X) = 1`, let `x` be
+extreme in `B` and `f` extreme in `B*`. If a linear isometry `g` satisfies `f (S (g x)) = 0`
+for every `S ∈ Z(X)`, then `f (g x) = ±1`. -/
 theorem apply_eq_one_or_of_forall_skewHermitian [FiniteDimensional ℝ X]
     (h1 : secondNumericalIndex X = 1) {x : X}
     (hx : x ∈ (Metric.closedBall (0 : X) 1).extremePoints ℝ) {f : StrongDual ℝ X}

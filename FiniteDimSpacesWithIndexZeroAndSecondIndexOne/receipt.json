@@ -23,34 +23,34 @@
   "target": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne",
   "sanity_file": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Sanity.lean",
   "source_files": 27,
-  "sources_sha256": "d2c5112d99d966b424498e9797c2d9ecf1ad1829305949b31c19256fdd67e49a",
+  "sources_sha256": "c34606390ead3ab80ed2a091621b7e81c228cfb9211e978fc2a7f8136bdf9a2e",
   "per_file_sha256": {
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.lean": "e7c2adb55202bf1650f28ec8f7e4c553e8dc2039f085a716dacdb49770867541",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Assembly.lean": "1fe89f9920c89591e84c4fe02d4a66024e5443fe733e6af8b55f14ca739099ae",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Basic.lean": "0799b5eaac49def1f8430319ab46f299425319126366b7377ed872d6d53996da",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/ConvexCompact.lean": "39f9d5d9639901c060fe91b90096900d32f251709062d5d70b797d98da4a8a3c",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/CriticalCertificate.lean": "97648bc3c5104bb6b6ac49e277efb73d5a8427b5ae22a7fb14212692e8ccaa42",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/CriticalValue.lean": "018935731684dcfe1937df6e1693b67f2be41a1ed20d4a76dd9a99b6500d1e4f",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/CriticalCertificate.lean": "35fed1c52970bf06ae511eb9b488444bcc53e072d3d6d9927689f481f06d93a9",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/CriticalValue.lean": "26a0a45b694408f27aed55876ad71e9951c5390be55072ab3bb10bbeeee147b7",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Defs.lean": "b6d5b20d56e42af85a9f11acef7524d2f8a19e115d58e7a149b0ef11a8a1882a",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/DualForm.lean": "84d145a3b4a220bf27f88e60cc65ce438949858ab8b82e204c00c51733d88cf8",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/DualForm.lean": "e32eeb40450d5c1137063269abfbb34a45fe146bab21e5a7eb5749b1508cb668",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/EuclideanBall.lean": "9b9daaa2ef58d3e9cc9e384f3d02fa0da19d7d2d0104be4088ac0062798622f6",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Extreme.lean": "049c31f6a89485f8a3525b4ae4b83533e9a6f63c03be7dc6ba638e299edf146d",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Frame.lean": "c91398c07b4b95fae85f706244c88e8206bee15e34659af31ec3d04f8071057f",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Headline.lean": "82ce18012562112ac3561842b8249f469e5e68c8beb6778b490c5cd37fefa468",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Hilbert.lean": "1e446d384c386715883ad5028fb8ba609c89ab9b3d883b6a26a57dd50427c33b",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Extreme.lean": "8590c45bb139661920ee6ce8f713110d1604dad36ad7987084b55e4cd983db89",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Frame.lean": "131318e1ac57c5a434773e24ead53f26dfb8d086c1263f41922260c2695d241d",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Headline.lean": "281a7632b15a2602d5c51700b3af0f53517b1340ad6a949d937fed4ced74de2f",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Hilbert.lean": "69d2864b5fa956f34c984b97d6c8fe5843706ecb227c4cd1c9e24fbc871dd6c4",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Invariant.lean": "dbda4d01c7dcfe5deea281dcf380fa7327cb85c588afd0e5de018e2f12daea39",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Isometry.lean": "9c2218e9b0c56b90aa13dae40b6eafd5df5d53389cdee1bfd34b6da5119d886a",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Key.lean": "a45d59555f35e4c9e538c9953da467263b3541126be33117ceb037539b78b3e6",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Projection.lean": "204620114a43b20985e837b43392d8bfe7c96cbcad2cab83e1aa59a10be181ed",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/QSpace.lean": "46301183b7b0502c50d9af9bdbc31ac0d98417ed4359d61ef078938aac0a6750",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Isometry.lean": "870721f66b91fe83e2cef55659958dd3d2f5f55270d197cc93bde3e115e37534",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Key.lean": "e6d0172fb65437bd0d7df144585a77edc4945906f7355b3e9ad9a251770b3988",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Projection.lean": "919119e67697ccf074eddcc2955d71c44968eb19310cd2b88fa8b7985b3960cb",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/QSpace.lean": "5dc01f0e12105239fae71b7f6aa801d2e9c6b3b68249dae477c50b202f67b38d",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/RealLine.lean": "3d9e027ab656b4a59b227b4912f1f2a5d67472d8382cd8392d7f75ee21f7a348",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Reformulations.lean": "48d1ff434e61785c95dd63aab473c71fd081c12b92d6f2fb80f003a88e7c6851",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Rotation.lean": "e748c498b6c16b12b1d7e802a7289d992097b76833bf2da92ae7139e9e8bc522",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Rotation.lean": "6e7403430c18c232a44e52cae42cd355a9e25be6b2564d33d52aa9f78be9ab08",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Sanity.lean": "f6165b023ca3776ed18082b063b6d739df2b32eb2d1d5fce93cecb9ce84260d6",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Scalar.lean": "f2ae55073610e753e853e491972dd3e0d23f940b325b6446c935e394c2e6e8b6",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step6.lean": "9816d26df16cd5c501011128c6fcbd9e8999516a754eff52e096e5b730bfccce",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step7.lean": "21fe0b298fd8b23a5a960afe474de241b8a4753be33487c70406d502d20fc0b5",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Tools.lean": "a9686751958abacbcd50ab4d4e26eb4a9b654fbc4a8e892927dbb1536890fa00",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Scalar.lean": "87181ec79d10d0129d41de5d673e88942bdc3ee3358e552abf1b2345b7669b2b",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step6.lean": "2292591d7047443853f4c33fa240f736e5a796fc34f627388c47f38cb78dc1e6",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step7.lean": "6b1ceae7883a327aef6cd72481c09a92e3d38e42820572e3709bd55ad3414965",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Tools.lean": "d7443944fcb57340e9ef757db369bef1beb7e5406ff54add7fb0e2a33caa0d87",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Verify.lean": "b8cf40487d1582562c2558ae079b2bf0591aac56a14cf42ad453d5d4b2975ae8"
   },
   "inputs_sha256": {
@@ -59,28 +59,28 @@
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Assembly.lean": "1fe89f9920c89591e84c4fe02d4a66024e5443fe733e6af8b55f14ca739099ae",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Basic.lean": "0799b5eaac49def1f8430319ab46f299425319126366b7377ed872d6d53996da",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/ConvexCompact.lean": "39f9d5d9639901c060fe91b90096900d32f251709062d5d70b797d98da4a8a3c",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/CriticalCertificate.lean": "97648bc3c5104bb6b6ac49e277efb73d5a8427b5ae22a7fb14212692e8ccaa42",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/CriticalValue.lean": "018935731684dcfe1937df6e1693b67f2be41a1ed20d4a76dd9a99b6500d1e4f",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/CriticalCertificate.lean": "35fed1c52970bf06ae511eb9b488444bcc53e072d3d6d9927689f481f06d93a9",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/CriticalValue.lean": "26a0a45b694408f27aed55876ad71e9951c5390be55072ab3bb10bbeeee147b7",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Defs.lean": "b6d5b20d56e42af85a9f11acef7524d2f8a19e115d58e7a149b0ef11a8a1882a",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/DualForm.lean": "84d145a3b4a220bf27f88e60cc65ce438949858ab8b82e204c00c51733d88cf8",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/DualForm.lean": "e32eeb40450d5c1137063269abfbb34a45fe146bab21e5a7eb5749b1508cb668",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/EuclideanBall.lean": "9b9daaa2ef58d3e9cc9e384f3d02fa0da19d7d2d0104be4088ac0062798622f6",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Extreme.lean": "049c31f6a89485f8a3525b4ae4b83533e9a6f63c03be7dc6ba638e299edf146d",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Frame.lean": "c91398c07b4b95fae85f706244c88e8206bee15e34659af31ec3d04f8071057f",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Headline.lean": "82ce18012562112ac3561842b8249f469e5e68c8beb6778b490c5cd37fefa468",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Hilbert.lean": "1e446d384c386715883ad5028fb8ba609c89ab9b3d883b6a26a57dd50427c33b",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Extreme.lean": "8590c45bb139661920ee6ce8f713110d1604dad36ad7987084b55e4cd983db89",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Frame.lean": "131318e1ac57c5a434773e24ead53f26dfb8d086c1263f41922260c2695d241d",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Headline.lean": "281a7632b15a2602d5c51700b3af0f53517b1340ad6a949d937fed4ced74de2f",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Hilbert.lean": "69d2864b5fa956f34c984b97d6c8fe5843706ecb227c4cd1c9e24fbc871dd6c4",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Invariant.lean": "dbda4d01c7dcfe5deea281dcf380fa7327cb85c588afd0e5de018e2f12daea39",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Isometry.lean": "9c2218e9b0c56b90aa13dae40b6eafd5df5d53389cdee1bfd34b6da5119d886a",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Key.lean": "a45d59555f35e4c9e538c9953da467263b3541126be33117ceb037539b78b3e6",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Projection.lean": "204620114a43b20985e837b43392d8bfe7c96cbcad2cab83e1aa59a10be181ed",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/QSpace.lean": "46301183b7b0502c50d9af9bdbc31ac0d98417ed4359d61ef078938aac0a6750",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Isometry.lean": "870721f66b91fe83e2cef55659958dd3d2f5f55270d197cc93bde3e115e37534",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Key.lean": "e6d0172fb65437bd0d7df144585a77edc4945906f7355b3e9ad9a251770b3988",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Projection.lean": "919119e67697ccf074eddcc2955d71c44968eb19310cd2b88fa8b7985b3960cb",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/QSpace.lean": "5dc01f0e12105239fae71b7f6aa801d2e9c6b3b68249dae477c50b202f67b38d",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/RealLine.lean": "3d9e027ab656b4a59b227b4912f1f2a5d67472d8382cd8392d7f75ee21f7a348",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Reformulations.lean": "48d1ff434e61785c95dd63aab473c71fd081c12b92d6f2fb80f003a88e7c6851",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Rotation.lean": "e748c498b6c16b12b1d7e802a7289d992097b76833bf2da92ae7139e9e8bc522",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Rotation.lean": "6e7403430c18c232a44e52cae42cd355a9e25be6b2564d33d52aa9f78be9ab08",
     "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Sanity.lean": "f6165b023ca3776ed18082b063b6d739df2b32eb2d1d5fce93cecb9ce84260d6",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Scalar.lean": "f2ae55073610e753e853e491972dd3e0d23f940b325b6446c935e394c2e6e8b6",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step6.lean": "9816d26df16cd5c501011128c6fcbd9e8999516a754eff52e096e5b730bfccce",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step7.lean": "21fe0b298fd8b23a5a960afe474de241b8a4753be33487c70406d502d20fc0b5",
-    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Tools.lean": "a9686751958abacbcd50ab4d4e26eb4a9b654fbc4a8e892927dbb1536890fa00",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Scalar.lean": "87181ec79d10d0129d41de5d673e88942bdc3ee3358e552abf1b2345b7669b2b",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step6.lean": "2292591d7047443853f4c33fa240f736e5a796fc34f627388c47f38cb78dc1e6",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Step7.lean": "6b1ceae7883a327aef6cd72481c09a92e3d38e42820572e3709bd55ad3414965",
+    "FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Tools.lean": "d7443944fcb57340e9ef757db369bef1beb7e5406ff54add7fb0e2a33caa0d87",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "706ee4105c467e7ec7a4564208b0b184b81c643bad3727ad6679e2f881811c73"
   },
@@ -1533,7 +1533,10 @@
   "declarations_verified": 281,
   "axioms_stdout_sha256": "a7a6de24130823342a7998dcc76c40ce62580ff7435c37d832eab9b3a437edb9",
   "kernel_audit": {
+    "custom_definition_count": 165,
     "ok": true,
+    "spec_comparator_checked": 13,
+    "spec_mismatches": [],
     "theorem_types": {
       "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_J_J": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {F : FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame X} {y : X},   F.IsNormal y → Eq (ContinuousLinearMap.funLike.coe (ContinuousLinearMap.funLike.coe F.Q (F.J y)) (F.J y)) 1",
       "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame.Q_J_J_of_isTop": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace Real X]   {F : FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Frame X} {r : X},   F.IsTop r →     Eq (ContinuousLinearMap.funLike.coe (ContinuousLinearMap.funLike.coe F.Q (F.J r)) (F.J r))       (ContinuousLinearMap.funLike.coe (ContinuousLinearMap.funLike.coe F.Q r) r)",
@@ -1983,67 +1986,25 @@
       "_private.FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Hilbert.0.FiniteDimSpacesWithIndexZeroAndSecondIndexOne.mulI._proof_4 (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Hilbert)",
       "_private.FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Hilbert.0.FiniteDimSpacesWithIndexZeroAndSecondIndexOne.mulI._proof_5 (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Hilbert)",
       "_private.FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Hilbert.0.FiniteDimSpacesWithIndexZeroAndSecondIndexOne.mulI._proof_6 (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Hilbert)"
-    ],
-    "custom_definition_count": 165,
-    "spec_comparator_checked": 13,
-    "spec_mismatches": []
+    ]
   },
   "kernel_fidelity": {
-    "ok": true,
-    "errors": [],
-    "statements": {
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] (T : X →L[ℝ] X), FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius T ≤ Metric.infDist T (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X)",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X] [Nontrivial X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex X = 0 ↔ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X ≠ {0}",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [Nontrivial X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1 ↔ ∀ (T : X →L[ℝ] X), FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius T = Metric.infDist T (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X)",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X] [Nontrivial X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex X = 0 → FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1 → FiniteDimSpacesWithIndexZeroAndSecondIndexOne.NormFromInnerProduct X",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1 → ∀ {x : X}, x ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∀ {f : StrongDual ℝ X}, f ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∀ {g : X →L[ℝ] X}, (∀ (y : X), ‖g y‖ = ‖y‖) → (∀ S ∈ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X, f (S (g x)) = 0) → f (g x) = 1 ∨ f (g x) = -1"
-    },
-    "statement_sha256": {
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist": "52e508481730b9948ecc3411be9ddf9cf68a2d526fa656723bc0be353f0c7f5e",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff": "0d81d9ac683048e4359f9ca5a44fa22af9e0b2d0cd45d778a8ac125665b87690",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff": "a8fc31f9115eb3e6b2c676a4e9baef92bbb9d04eb8b71d7e2314e1c922ebfe1b",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero": "bb9569898bd4801fd44d022e99a070cba02ed65836e5db7b37476c91bffb843a",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian": "05de54b9438e9805a1816b84e5d5eaa47641ff9561ff3a3c1629040ed6e57dfd"
-    },
     "binders": {
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist": 4,
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff": 5,
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff": 4,
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian": 12,
       "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero": 7,
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian": 12
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff": 5,
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist": 4,
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff": 4
     },
+    "errors": [],
     "nonvacuity": {
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist": "∃ (X : Type u_1) (inst : NormedAddCommGroup X) (inst_1 : NormedSpace ℝ X) (T : X →L[ℝ] X), True",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff": "∃ (X : Type u_1) (inst : NormedAddCommGroup X) (inst_1 : NormedSpace ℝ X) (_ : FiniteDimensional ℝ X) (_ : Nontrivial X), True",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff": "∃ (X : Type u_1) (inst : NormedAddCommGroup X) (inst : NormedSpace ℝ X) (_ : Nontrivial X), True",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian": "∃ (X : Type u_1) (inst : NormedAddCommGroup X) (inst_1 : NormedSpace ℝ X) (_ : FiniteDimensional ℝ X) (_ : FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1) (x : X) (_ : x ∈ Set.extremePoints ℝ (Metric.closedBall 0 1)) (f : StrongDual ℝ X) (_ : f ∈ Set.extremePoints ℝ (Metric.closedBall 0 1)) (g : X →L[ℝ] X) (_ : ∀ (y : X), ‖g y‖ = ‖y‖) (_ : ∀ S ∈ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X, f (S (g x)) = 0), True",
       "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero": "∃ (X : Type u_1) (inst : NormedAddCommGroup X) (inst_1 : NormedSpace ℝ X) (_ : FiniteDimensional ℝ X) (_ : Nontrivial X) (_ : FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex X = 0) (_ : FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1), True",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian": "∃ (X : Type u_1) (inst : NormedAddCommGroup X) (inst_1 : NormedSpace ℝ X) (_ : FiniteDimensional ℝ X) (_ : FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1) (x : X) (_ : x ∈ Set.extremePoints ℝ (Metric.closedBall 0 1)) (f : StrongDual ℝ X) (_ : f ∈ Set.extremePoints ℝ (Metric.closedBall 0 1)) (g : X →L[ℝ] X) (_ : ∀ (y : X), ‖g y‖ = ‖y‖) (_ : ∀ S ∈ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X, f (S (g x)) = 0), True"
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff": "∃ (X : Type u_1) (inst : NormedAddCommGroup X) (inst_1 : NormedSpace ℝ X) (_ : FiniteDimensional ℝ X) (_ : Nontrivial X), True",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist": "∃ (X : Type u_1) (inst : NormedAddCommGroup X) (inst_1 : NormedSpace ℝ X) (T : X →L[ℝ] X), True",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff": "∃ (X : Type u_1) (inst : NormedAddCommGroup X) (inst : NormedSpace ℝ X) (_ : Nontrivial X), True"
     },
-    "witnesses": {
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian": [
-        "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian_nonvacuous"
-      ],
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero": [
-        "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero_nonvacuous"
-      ],
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff": [
-        "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff_nonvacuous"
-      ],
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist": [
-        "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist_nonvacuous"
-      ],
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff": [
-        "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff_nonvacuous"
-      ]
-    },
-    "surface": [
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.IsState",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex",
-      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.NormFromInnerProduct"
-    ],
+    "ok": true,
     "orphan_instances": [],
     "sanity_theorems": [
       {
@@ -2526,7 +2487,46 @@
         "name": "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero_nonvacuous",
         "statement": "∃ (X : Type) (x : NormedAddCommGroup X) (x_1 : NormedSpace ℝ X) (_ : FiniteDimensional ℝ X) (_ : Nontrivial X) (_ : FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex X = 0) (_ : FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1), True"
       }
-    ]
+    ],
+    "statement_sha256": {
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian": "05de54b9438e9805a1816b84e5d5eaa47641ff9561ff3a3c1629040ed6e57dfd",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero": "bb9569898bd4801fd44d022e99a070cba02ed65836e5db7b37476c91bffb843a",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff": "0d81d9ac683048e4359f9ca5a44fa22af9e0b2d0cd45d778a8ac125665b87690",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist": "52e508481730b9948ecc3411be9ddf9cf68a2d526fa656723bc0be353f0c7f5e",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff": "a8fc31f9115eb3e6b2c676a4e9baef92bbb9d04eb8b71d7e2314e1c922ebfe1b"
+    },
+    "statements": {
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1 → ∀ {x : X}, x ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∀ {f : StrongDual ℝ X}, f ∈ Set.extremePoints ℝ (Metric.closedBall 0 1) → ∀ {g : X →L[ℝ] X}, (∀ (y : X), ‖g y‖ = ‖y‖) → (∀ S ∈ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X, f (S (g x)) = 0) → f (g x) = 1 ∨ f (g x) = -1",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X] [Nontrivial X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex X = 0 → FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1 → FiniteDimSpacesWithIndexZeroAndSecondIndexOne.NormFromInnerProduct X",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [FiniteDimensional ℝ X] [Nontrivial X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex X = 0 ↔ FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X ≠ {0}",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] (T : X →L[ℝ] X), FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius T ≤ Metric.infDist T (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X)",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] [Nontrivial X], FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex X = 1 ↔ ∀ (T : X →L[ℝ] X), FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius T = Metric.infDist T (FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian X)"
+    },
+    "surface": [
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.skewHermitian",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.IsState",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex",
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.NormFromInnerProduct"
+    ],
+    "witnesses": {
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian": [
+        "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.apply_eq_one_or_of_forall_skewHermitian_nonvacuous"
+      ],
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero": [
+        "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.normFromInnerProduct_of_numericalIndex_eq_zero_nonvacuous"
+      ],
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff": [
+        "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalIndex_eq_zero_iff_nonvacuous"
+      ],
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist": [
+        "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.numericalRadius_le_infDist_nonvacuous"
+      ],
+      "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff": [
+        "FiniteDimSpacesWithIndexZeroAndSecondIndexOne.secondNumericalIndex_eq_one_iff_nonvacuous"
+      ]
+    }
   },
   "omitted_internal_source_files": 3,
   "reader_copy_rewrites": {

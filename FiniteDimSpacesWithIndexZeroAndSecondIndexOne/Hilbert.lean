@@ -12,10 +12,10 @@ public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-! States of a real Hilbert space: the functional of a state `(x, f)` is `⟪x, ·⟫`. Hence an
 operator `S` with `⟪x, S x⟫ = 0` for all `x` has numerical radius zero; multiplication by `i` on
-`ℂ`, as a real Hilbert space, is one, so `n(ℂ) = 0`. Conversely (KLMM Theorem 3.3, cited in
-the source document; here in finite dimension), `v(T) = dist(T, Z(H))` for every `T`: the skew
-part `(T - T†) / 2` lies in `Z(H)` and the norm of the symmetric part is its numerical radius.
-So `n'(H) = 1`, and `ℂ` satisfies both hypotheses of the headline. -/
+`ℂ`, as a real Hilbert space, is one, so `n(ℂ) = 0`. On any real Hilbert space `H`,
+`v(T) = dist(T, Z(H))` for every `T`. The skew part `(T - T†) / 2` lies in `Z(H)` and the norm
+of the symmetric part is its numerical radius. For nonzero `H` this gives `n'(H) = 1`
+(KLMM Theorem 3.3), so `ℂ` satisfies both hypotheses of the headline. -/
 
 public section
 

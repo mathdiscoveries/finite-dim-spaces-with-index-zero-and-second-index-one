@@ -12,13 +12,15 @@ public import Mathlib.Analysis.InnerProductSpace.Spectrum
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.Analysis.SpecificLimits.Basic
 
-/-! Top-frequency orthogonal projection and contractive perturbations: the norm-one maps `P` and
-`P ± ε S (1 - P)`.
+/-! Top-frequency orthogonal projection and contractive perturbations. The maps `P` and
+`P ± ε S (1 - P)` are contractive.
 
-Let `S ∈ Z(X)` be skew for a positive definite form `Q` with `Q(Sx, Sx) ≤ ω² Q(x, x)`. Then
+Let `X` be a finite-dimensional real normed space, `Q` an inner product on `X` and `ω > 0`.
+Suppose `S ∈ Z(X)` is skew for `Q` and `Q(Sx, Sx) ≤ ω² Q(x, x)` for all `x`. Then
 `-S²` is symmetric for `Q` (spectral theorem in `QSpace`), so `X` is spanned by vectors `v` with
 `S² v = -m² v`, `0 ≤ m ≤ ω`. Let `Pr` keep the components with `m = ω`. The isometries
-`V_j = (-1)^j e^{(jπ/ω) S}` act on such a `v` as `V_j v = cos (j θ_m) v + (sin (j θ_m) / m) S v`
+`V_j = (-1)^j e^{(jπ/ω) S}` act by `V_j v = cos (jπ) v` at `m = 0` and, for `m > 0`, by
+`V_j v = cos (j θ_m) v + (sin (j θ_m) / m) S v`
 with `θ_m = π (1 + m/ω)`, and `θ_m ∈ 2πℤ` only for `m = ω`. With `ψ_j = Σ_{μ ∈ Λ} 2μ sin (j θ_μ)`
 over the frequencies `Λ` in `(0, ω)`, Cesàro means of `cos (j φ)` and `sin (j φ)` (geometric sums)
 give `(1/N) Σ_{j<N} (1 + s ψ_j) V_j z → Pr z + s S (z - Pr z)`. For `|s| ≤ ε` the weights are
@@ -75,7 +77,7 @@ theorem hasMean_const (c : ℝ) : HasMean (fun _ => c) c := by
   rw [Finset.sum_const, Finset.card_range, nsmul_eq_mul, ← mul_assoc,
     inv_mul_cancel₀ (Nat.cast_ne_zero.mpr hN), one_mul]
 
-/-- Bounded partial sums have Cesàro mean `0`. -/
+/-- A sequence with bounded partial sums has Cesàro mean `0`. -/
 theorem hasMean_zero_of_bdd {f : ℕ → ℝ} {C : ℝ} (h : ∀ N, |∑ j ∈ Finset.range N, f j| ≤ C) :
     HasMean f 0 := by
   unfold HasMean
@@ -265,6 +267,7 @@ theorem turn_mem_isometries [FiniteDimensional ℝ X] {S : X →L[ℝ] X}
     one_pow, one_mul]
 
 /-- **C1 on a frequency.** If `S² v = -m² v` (and `S v = 0` when `m = 0`), then
+`V_j v = cos (jπ) v` when `m = 0`, and for `m ≠ 0`
 `V_j v = cos (j θ_m) v + (sin (j θ_m) / m) S v`. -/
 theorem turn_apply_of_freq [FiniteDimensional ℝ X] {S : X →L[ℝ] X} {ω : ℝ} {v : X} {m : ℝ}
     (hv : S (S v) = -(m ^ 2) • v) (h0 : m = 0 → S v = 0) (j : ℕ) :
@@ -479,8 +482,9 @@ theorem norm_partSum_add_le [FiniteDimensional ℝ X] {S : X →L[ℝ] X}
 end Projection
 
 open Projection in
-/-- **Top-frequency projection and norm bound.** Let `S ∈ Z(X)` be skew for the positive definite form `Q` of `P`,
-with `Q(Sx, Sx) ≤ ω² Q(x, x)`. Then there are a linear map `Pr` onto vectors with
+/-- **Top-frequency projection and norm bound.** In finite dimension let `ω > 0` and let
+`S ∈ Z(X)` be skew for the positive definite form `Q` of `P`, with `Q(Sx, Sx) ≤ ω² Q(x, x)`
+for all `x`. Then there are a linear map `Pr` onto vectors with
 `S² w = -ω² w`, `Q`-orthogonal along them (`Pr` is the `Q`-orthogonal projection onto the
 `ω²`-eigenspace of `-S²`), and `ε > 0`, such that `Pr` and `Pr ± ε S (1 - Pr)` have norm at
 most `1`. -/

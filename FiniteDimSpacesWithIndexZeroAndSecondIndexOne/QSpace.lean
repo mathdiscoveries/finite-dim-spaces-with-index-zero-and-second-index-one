@@ -87,7 +87,7 @@ theorem lin_equiv (T : X →L[ℝ] X) (x : X) : lin P T (equiv P x) = equiv P (T
 
 theorem lin_mul (S T : X →L[ℝ] X) : lin P (S * T) = lin P S * lin P T := rfl
 
-/-- An operator skew for `Q` squares to a symmetric operator of the copy. -/
+/-- For two operators `S` and `T` skew for `Q`, the sum `S T + T S` is symmetric on the copy. -/
 theorem isSymmetric_lin_mul_of_skew {S T : X →L[ℝ] X}
     (hS : ∀ x y, P.Q (S x) y = -P.Q x (S y)) (hT : ∀ x y, P.Q (T x) y = -P.Q x (T y)) :
     (lin P S * lin P T + lin P T * lin P S).IsSymmetric := fun x y => by

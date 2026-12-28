@@ -8,13 +8,15 @@ module
 public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Tools
 public import FiniteDimSpacesWithIndexZeroAndSecondIndexOne.Scalar
 
-/-! Dual face rigidity: the face `F*_y = {f ∈ B* : f y = 1}` is `{h}`.
+/-! Dual face rigidity in a nonzero finite-dimensional real normed space with `n'(X) = 1`.
+For a normal vector `y` of a frame and `h = Q y`, the face `F*_y = {f ∈ B* : f y = 1}` is `{h}`.
 
 Dual face uniqueness with explicit constants. If `F*_y` had a
 second point, two of its points `f⁺, f⁻` and a vector `w` would have `f^± w = ±1` and `|κ w| ≤ 1`
 on `F*_y`. The key lemma makes `u = (y_{c,σ} ⊗ f⁺ + y_{c,-σ} ⊗ f⁻)/2` vanish on `Z(X)`, so
-`n'(X) = 1` gives `v(T_a) ≥ √(1 + a²)` for `T_a z = h(z) y + a h'(z) w`. A state attaining
-`v(T_a)` then contradicts consequence (S) of Step 4 for one small fixed `a`. -/
+`n'(X) = 1` gives `v(T_a) ≥ √(1 + a²)` for `T_a z = h(z) y + a h'(z) w`. Starting from a state
+attaining `v(T_a)`, we adjust signs to get a pair in the two balls that contradicts consequence
+(S) of Step 4 for one small fixed `a`. -/
 
 @[expose] public section
 
@@ -37,7 +39,7 @@ theorem apply_eq_zero_of_isState {x : X} {f : StrongDual ℝ X} (h : IsState x f
   rw [hT'] at e
   exact abs_nonpos_iff.mp e
 
-/-- The explicit smallness constant of Steps 6 and 7. -/
+/-- A small positive `η` for Step 7. -/
 theorem exists_small (c0 K : ℝ) (hc0 : 0 < c0) (hK : 0 ≤ K) :
     ∃ η : ℝ, 0 < η ∧ η ≤ 1 / 2 ∧ η * (c0 * K + 9 / 8 + 1 + K) ≤ c0 / 8 := by
   have hD : 0 < c0 * K + 9 / 8 + 1 + K := by positivity
@@ -138,7 +140,8 @@ theorem S_J (hy : F.IsNormal y) : F.S (F.J y) = -F.ω • y := by
 theorem S_y (hy : F.IsNormal y) : F.S y = F.ω • F.J y := by
   rw [Frame.J, smul_smul, mul_inv_cancel₀ F.hω.ne', one_smul]
 
-/-- Two points of `F*_y`, other than `h` if `F*_y ≠ {h}`, and a vector separating them. -/
+/-- In finite dimension, if `y` is normal and `F*_y` contains a point other than `h = Q y`,
+two points of the face take values `1` and `-1` on some `w` with `|κ w| ≤ 1` throughout the face. -/
 theorem exists_dualFace_sep [FiniteDimensional ℝ X] (hy : F.IsNormal y) {f : StrongDual ℝ X}
     (hf : ‖f‖ ≤ 1) (hf1 : f y = 1) (hne : f ≠ F.Q y) :
     ∃ (fp fm : StrongDual ℝ X) (w : X), ‖fp‖ ≤ 1 ∧ fp y = 1 ∧ ‖fm‖ ≤ 1 ∧ fm y = 1 ∧
@@ -223,7 +226,8 @@ theorem add_mul_le_numericalRadius_opT [Nontrivial X] [FiniteDimensional ℝ X]
   rw [e] at h
   exact h
 
-/-- A state attaining `v(T_a) ≥ s`, with the signs of `h(z)` and `κ(y)` made positive. -/
+/-- From an attaining state obtain `z ∈ B` and `κ ∈ B*` with `κ (S z) = 0`, `κ (T_a z) ≥ s`,
+`h(z) > 0` and `κ(y) > 0`. -/
 theorem exists_good_state [FiniteDimensional ℝ X] [Nontrivial X] (hy : F.IsNormal y) {w : X}
     {a s : ℝ}
     (hexp : ∀ (z : X) (κ : StrongDual ℝ X),
@@ -257,7 +261,8 @@ theorem exists_good_state [FiniteDimensional ℝ X] [Nontrivial X] (hy : F.IsNor
     · rw [ContinuousLinearMap.neg_apply]; linarith
 
 set_option maxHeartbeats 400000 in
-/-- **Step 7.** `F*_y = {h}`. -/
+/-- **Step 7.** In a nonzero finite-dimensional real normed space with `n'(X) = 1`, if `y` is
+normal for a frame and `h = Q y`, then `F*_y = {h}`. -/
 theorem eq_of_apply_eq_one [FiniteDimensional ℝ X] [Nontrivial X]
     (hv : secondNumericalIndex X = 1) (hy : F.IsNormal y) {f : StrongDual ℝ X}
     (hf : ‖f‖ ≤ 1) (hf1 : f y = 1) : f = F.Q y := by
@@ -302,7 +307,7 @@ theorem eq_of_apply_eq_one [FiniteDimensional ℝ X] [Nontrivial X]
       field_simp
       linarith
     rwa [e] at h
-  -- a state attaining `v(T_a)`, with signs fixed
+  -- a pair in the two balls with κ (S z) = 0, κ (T_a z) ≥ s, h(z) > 0 and κ(y) > 0
   have hexp : ∀ (z : X) (κ : StrongDual ℝ X),
       κ (F.opT y w a z) = F.Q y z * κ y + a * (F.Q (F.J y) z * κ w) := by
     intro z κ
