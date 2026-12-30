@@ -1,4 +1,4 @@
-# Finite-dimensional spaces with numerical index zero and second numerical index one are Euclidean (KLMM16 Problem 10.5, finite-dimensional case)
+# A criterion for Euclidean norms using two numerical indices
 
 Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "Finite-dimensional spaces with numerical index zero and second numerical index one are Euclidean (KLMM16 Problem 10.5, finite-dimensional case)"
+title: "A criterion for Euclidean norms using two numerical indices"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

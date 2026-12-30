@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Finite-dimensional real Banach spaces with numerical index zero and second numerical index one are Euclidean"
+  name: "A criterion for Euclidean norms using two numerical indices"
   description: "Let X be a nonzero finite-dimensional real Banach space with n(X) = 0 and n'(X) = 1: X has a nonzero skew-Hermitian operator, and every operator's numerical radius equals its distance to Z(X). We prove X is Euclidean, settling Problem 10.5 of Kim, Lee, Martín and Merí (Problem 9.5 in their 2017 revision) in finite dimensions; infinite dimensions are not treated. The proof selects S in Z(X) of top frequency w, shows T(Sx) lies in Z(X)x + R x for T in Z(X) and S^2 x = -w^2 x, averages the signed isometries (-1)^j exp((j pi/w)S) into a contractive projection, and exposes single points of both unit balls. Separately, Remark 13 extends the necessary extreme-pair condition of McGregor to possibly nonzero Z(X). On a finite-dimensional real normed space with n'(X) = 1, if x and f are extreme in the primal and dual unit balls and a linear isometry g of X satisfies f(S(gx)) = 0 for all S in Z(X), then f(gx) = ±1. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/finite-dim-spaces-with-index-zero-and-second-index-one"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["46B20", "47A12"]
 
 sources:
-  - title: "Finite-dimensional spaces with numerical index zero and second numerical index one are Euclidean (KLMM16 Problem 10.5, finite-dimensional case)"
+  - title: "A criterion for Euclidean norms using two numerical indices"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.24746558"
